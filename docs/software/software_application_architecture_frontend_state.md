@@ -73,6 +73,97 @@ sequenceDiagram
 
 <br>
 
+## 02. 状態管理が必要／不要な要件
+
+
+## 状態管理が必要な要件
+
+要件ごとに、使用するReactフックを次のとおりとする。
+
+<table>
+  <thead>
+    <tr>
+      <th>要件例</th>
+      <th>使用するReactフック</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>操作に応じて、ダイアログが開閉したり、コピー完了が表示されたりする</td>
+      <td><code>useState</code></td>
+    </tr>
+    <tr>
+      <td>検索条件やページを切り替えられる。ブラウザの戻る・進むでも同じ表示になる</td>
+      <td><code>useState</code>＋<code>useSearchParams</code>＋<code>use</code></td>
+    </tr>
+    <tr>
+      <td>表示モードや期間を切り替えられ、再読み込みしても同じ表示になる</td>
+      <td><code>useState</code>＋<code>useSearchParams</code></td>
+    </tr>
+    <tr>
+      <td>値をコピーでき、コピー完了が分かる</td>
+      <td><code>useState</code></td>
+    </tr>
+    <tr>
+      <td>日付や選択肢を選ぶと、フォーム内の表示が変わる</td>
+      <td><code>useState</code></td>
+    </tr>
+  </tbody>
+</table>
+
+## 状態管理が不要な要件
+
+次の要件では、状態管理を使用しない。
+
+<table>
+  <thead>
+    <tr>
+      <th>要件例</th>
+      <th>使用するReactフック</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>プロジェクトなどの一覧や詳細を見られる。データが更新されたら、画面の表示も最新になる</td>
+      <td><code>use</code></td>
+    </tr>
+    <tr>
+      <td>フォームに入力して送信すると、登録・更新できる。入力に誤りがあれば、その場で分かる</td>
+      <td><code>useActionState</code></td>
+    </tr>
+    <tr>
+      <td>一覧の行から、画面を切り替えずに削除などができる</td>
+      <td><code>useTransition</code></td>
+    </tr>
+    <tr>
+      <td>ボタンで最新のデータに更新できる</td>
+      <td><code>useTransition</code></td>
+    </tr>
+    <tr>
+      <td>登録・更新・削除の結果が、通知で分かる</td>
+      <td><code>use</code>＋<code>useEffect</code></td>
+    </tr>
+    <tr>
+      <td>入力や選択に応じて、ほかの値から求まる表示が変わる</td>
+      <td><code>useMemo</code></td>
+    </tr>
+    <tr>
+      <td>フォームに入力して送信している間、送信中であることが分かる</td>
+      <td><code>useFormStatus</code></td>
+    </tr>
+    <tr>
+      <td>一覧の行から削除などをしている間、処理中であることが分かる</td>
+      <td><code>useTransition</code></td>
+    </tr>
+    <tr>
+      <td>別のページへ移っている間、読み込み中であることが分かる</td>
+      <td><code>useTransition</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
 ## 03. 状態管理するべきデータ
 
 ### 選択途中の絞り込み条件
