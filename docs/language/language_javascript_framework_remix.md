@@ -81,7 +81,7 @@ SSR のアプリケーションで以下の順に処理を実行し、データ�
       <td>3</td>
       <td>remix コンポーネント</td>
       <td><code>app/components</code></td>
-      <td>UI ロジック、CSS スタイリングロジック、状態管理ロジック</td>
+      <td>UI レンダリング、CSS スタイリングロジック、状態管理ロジック</td>
       <td>View + ViewModel</td>
       <td>レンダリング処理を実行する。react コンポーネントとは区別する。また、<code>app/components</code> にある react コンポーネント（UI レンダリングロジック、状態管理ロジック）を呼び出す。 生成したページをブラウザに返信する。</td>
     </tr>
@@ -105,7 +105,7 @@ SSR のアプリケーションで以下の順に処理を実行し、データ�
       <td>6</td>
       <td>ローダー</td>
       <td><code>app/routes</code></td>
-      <td>UI ロジック、CSS スタイリングロジック、状態管理ロジック</td>
+      <td>UI レンダリング、CSS スタイリングロジック、状態管理ロジック</td>
       <td>View + ViewModel</td>
       <td>ブラウザ操作に応じて、アクションからデータを取得する。</td>
     </tr>
@@ -113,7 +113,7 @@ SSR のアプリケーションで以下の順に処理を実行し、データ�
       <td>7</td>
       <td>remix コンポーネント</td>
       <td><code>app/components</code></td>
-      <td>UI ロジック、CSS スタイリングロジック、状態管理ロジック</td>
+      <td>UI レンダリング、CSS スタイリングロジック、状態管理ロジック</td>
       <td>View + ViewModel</td>
       <td>２番に同じ</td>
     </tr>
