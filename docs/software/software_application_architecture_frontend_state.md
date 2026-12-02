@@ -25,8 +25,8 @@ UI レンダリングに必要なデータを保持し、ユーザー操作や�
 ```mermaid
 sequenceDiagram
     actor User as ユーザー
+    participant Browser as ブラウザ
     participant App as React アプリ
-    participant Browser as ブラウザー
     alt 入力途中で画面更新が必要
         User->>App: 入力・操作
         App->>App: 状態管理でデータを更新
@@ -74,7 +74,6 @@ sequenceDiagram
 <br>
 
 ## 02. 状態管理が必要／不要な要件
-
 
 ### 状態管理が必要な要件
 
