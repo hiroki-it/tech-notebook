@@ -29,7 +29,7 @@ sequenceDiagram
     participant Browser as ブラウザー
     alt 入力途中で画面更新が必要
         User->>App: 入力・操作
-        App->>App: 状態管理で状態を更新
+        App->>App: 状態管理でデータを更新
         App-->>User: 状態に応じて画面を更新
     else 送信時の検証で足りる
         User->>Browser: 入力してフォームを送信
