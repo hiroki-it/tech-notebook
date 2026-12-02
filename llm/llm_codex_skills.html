@@ -35984,7 +35984,7 @@
     <span class="md-icon" title="最終更新日">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年11月11日 04:55:13 JST">2026-11-11</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月2日 19:52:17 JST">2026-12-02</span>
   </span>
 
     
@@ -36101,8 +36101,8 @@ name: design-application-architecture-for-new-feature
 <span class="k">2.</span> フロントエンドの機能要件とUIモックに基づいてプレゼンテーション層を後述の番号で設計していく。
 <span class="k">3.</span> ユーザーにUIのパスが何になるかを求める。ユースケース（下書き、閲覧、登録、更新、削除）に応じたパスが必要である。例えば、`&lt;機能名&gt;/`（閲覧）、`&lt;機能名&gt;/new`（登録）、`&lt;機能名&gt;/edit`（更新）、`&lt;機能名&gt;/delete`(削除）になる。
 <span class="k">4.</span> 提示されたパスに対応する`&lt;パス&gt;.tsx`ファイルが`./app/presentation/routes`ディレクトリにあるかを探す。もしなければ、新しい`&lt;パス&gt;.tsx`ファイルを作成する。
-<span class="k">5.</span> <span class="sb">`.tsx`</span>ファイルに`component()`関数（名前は自由）を実装する。`component()`では、UIモックを実装するUIロジック、CSSスタイリング、状態管理のロジックを実装する。
-<span class="w">   </span><span class="k">-</span><span class="w"> </span>ほかの`&lt;パス&gt;.tsx`ファイルで再利用するUIロジックやCSSスタイリングでないかぎり、`./app/presentation/components`ディレクトリにファイルを作成しない。再利用するものであれば、`./app/presentation/components`ディレクトリ配下の適切なディレクトリにファイルを作成する。
+<span class="k">5.</span> <span class="sb">`.tsx`</span>ファイルに`component()`関数（名前は自由）を実装する。`component()`では、UIモックを実装するUIレンダリング、CSSスタイリング、状態管理のロジックを実装する。
+<span class="w">   </span><span class="k">-</span><span class="w"> </span>ほかの`&lt;パス&gt;.tsx`ファイルで再利用するUIレンダリングやCSSスタイリングでないかぎり、`./app/presentation/components`ディレクトリにファイルを作成しない。再利用するものであれば、`./app/presentation/components`ディレクトリ配下の適切なディレクトリにファイルを作成する。
 <span class="w">   </span><span class="k">-</span><span class="w"> </span>ほかの`&lt;パス&gt;.tsx`ファイルで再利用する状態管理でないかぎり、`./app/presentation/hooks`ディレクトリにファイルを作成しない。
 <span class="k">6.</span> フロントエンドにバリデーションが必要であれば、`./app/presentation/component/validators`ディレクトリに`&lt;バリデーションの対象名&gt;Validator.ts`を作成する。ここにバリデーションをロジックを実装する。
 <span class="k">7.</span> バックエンドの設計に進む。
