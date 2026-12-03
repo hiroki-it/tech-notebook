@@ -36484,7 +36484,7 @@
     <span class="md-icon" title="最終更新日">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月2日 21:41:23 JST">2026-12-02</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月3日 15:19:33 JST">2026-12-03</span>
   </span>
 
     
@@ -36520,7 +36520,7 @@
 <pre class="mermaid"><code>sequenceDiagram
     actor User as ユーザー
     participant Browser as ブラウザ
-    participant App as React アプリ
+    participant App as フロントエンドアプリ&lt;br&gt;（React製）
     alt 入力途中で画面更新が必要
         User-&gt;&gt;App: 入力・操作
         App-&gt;&gt;App: 状態管理でデータを更新
@@ -36573,23 +36573,23 @@
   </thead>
   <tbody>
     <tr>
-      <td>操作に応じて、ダイアログが開閉したり、コピー完了が表示されたりする</td>
+      <td>操作に応じて、ダイアログの開閉やコピー完了を動的に表示する</td>
       <td><code>useState</code></td>
     </tr>
     <tr>
-      <td>検索条件やページを切り替えられる。ブラウザの戻る・進むでも同じ表示になる</td>
+      <td>検索条件やページに応じた一覧を動的に表示する。ブラウザの戻る・進むでも同じ内容を表示する</td>
       <td><code>useState</code>＋<code>useSearchParams</code>＋<code>use</code></td>
     </tr>
     <tr>
-      <td>表示モードや期間を切り替えられ、再読み込みしても同じ表示になる</td>
+      <td>表示モードや期間に応じた内容を動的に表示する。再読み込みしても同じ内容を表示する</td>
       <td><code>useState</code>＋<code>useSearchParams</code></td>
     </tr>
     <tr>
-      <td>値をコピーでき、コピー完了が分かる</td>
+      <td>値をコピーし、コピー完了を動的に表示する</td>
       <td><code>useState</code></td>
     </tr>
     <tr>
-      <td>日付や選択肢を選ぶと、フォーム内の表示が変わる</td>
+      <td>日付や選択肢に応じて、フォーム内の表示を動的に切り替えて表示する</td>
       <td><code>useState</code></td>
     </tr>
   </tbody>
@@ -36606,39 +36606,39 @@
   </thead>
   <tbody>
     <tr>
-      <td>プロジェクトなどの一覧や詳細を見られる。データが更新されたら、画面の表示も最新になる</td>
+      <td>プロジェクトなどの一覧や詳細を表示する。データが更新されたら、最新の内容を動的に表示する</td>
       <td><code>use</code></td>
     </tr>
     <tr>
-      <td>フォームに入力して送信すると、登録・更新できる。入力に誤りがあれば、その場で分かる</td>
+      <td>フォームに入力して送信すると、登録・更新できる。入力に誤りがあれば、その場でエラーを動的に表示する</td>
       <td><code>useActionState</code></td>
     </tr>
     <tr>
-      <td>一覧の行から、画面を切り替えずに削除などができる</td>
+      <td>一覧の行から、画面を切り替えずに削除などをして、結果を動的に表示する</td>
       <td><code>useTransition</code></td>
     </tr>
     <tr>
-      <td>ボタンで最新のデータに更新できる</td>
+      <td>ボタンで最新のデータに更新して、動的に表示する</td>
       <td><code>useTransition</code></td>
     </tr>
     <tr>
-      <td>登録・更新・削除の結果が、通知で分かる</td>
+      <td>登録・更新・削除の結果を、通知で動的に表示する</td>
       <td><code>use</code>＋<code>useEffect</code></td>
     </tr>
     <tr>
-      <td>入力や選択に応じて、ほかの値から求まる表示が変わる</td>
+      <td>入力や選択に応じて、ほかの値から求まる内容を動的に表示する</td>
       <td><code>useMemo</code></td>
     </tr>
     <tr>
-      <td>フォームに入力して送信している間、送信中であることが分かる</td>
+      <td>フォームに入力して送信している間、送信中であることを動的に表示する</td>
       <td><code>useFormStatus</code></td>
     </tr>
     <tr>
-      <td>一覧の行から削除などをしている間、処理中であることが分かる</td>
+      <td>一覧の行から削除などをしている間、処理中であることを動的に表示する</td>
       <td><code>useTransition</code></td>
     </tr>
     <tr>
-      <td>別のページへ移っている間、読み込み中であることが分かる</td>
+      <td>別のページへ移っている間、読み込み中であることを動的に表示する</td>
       <td><code>useTransition</code></td>
     </tr>
   </tbody>
