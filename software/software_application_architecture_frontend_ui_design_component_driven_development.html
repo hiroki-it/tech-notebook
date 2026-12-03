@@ -10,16 +10,16 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="UI設計の知見を記録しています。">
+        <meta name="description" content="Component-Driven Developmentの知見を記録しています。">
       
       
         <meta name="author" content="Hiroki Hasegawa">
       
       
-        <link rel="canonical" href="https://hiroki-it.github.io/tech-notebook/software/software_application_architecture_frontend_ui_design.html">
+        <link rel="canonical" href="https://hiroki-it.github.io/tech-notebook/software/software_application_architecture_frontend_ui_design_component_driven_development.html">
       
       
-        <link rel="prev" href="software_application_architecture_frontend_state_management.html">
+        <link rel="prev" href="software_application_architecture_frontend_ui_design_atomic_design.html">
       
       
         <link rel="next" href="software_application_architecture_frontend_ui_design_design_system.html">
@@ -33,7 +33,7 @@
     
     
       
-        <title>【IT技術の知見】UI設計 - 俺の技術ノート</title>
+        <title>【IT技術の知見】Component-Driven Development - 俺の技術ノート</title>
       
     
     
@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#ui" class="md-skip">
+        <a href="#component-driven-development" class="md-skip">
           コンテンツにスキップ
         </a>
       
@@ -166,7 +166,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              【IT技術の知見】UI設計
+              【IT技術の知見】Component-Driven Development
             
           </span>
         </div>
@@ -1941,6 +1941,8 @@
       
         
       
+        
+      
     
     
     
@@ -2072,6 +2074,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="software_application_architecture_frontend_ui_design_atomic_design.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atomic Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -2091,7 +2121,7 @@
   <span class="md-ellipsis">
     
   
-    UI設計
+    Component-Driven Development
   
 
     
@@ -2102,14 +2132,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="software_application_architecture_frontend_ui_design.html" class="md-nav__link md-nav__link--active">
+      <a href="software_application_architecture_frontend_ui_design_component_driven_development.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    UI設計
+    Component-Driven Development
   
 
     
@@ -2148,38 +2178,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#01-atomic-design" class="md-nav__link">
+  <a href="#01-component-driven-development" class="md-nav__link">
     <span class="md-ellipsis">
       
-        01. Atomic Design
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="01. Atomic Design">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#atmic-design" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Atmic Design とは
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#02-component-driven-development" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        02. Component-Driven Development
+        01. Component-Driven Development とは
       
     </span>
   </a>
@@ -35829,38 +35831,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#01-atomic-design" class="md-nav__link">
+  <a href="#01-component-driven-development" class="md-nav__link">
     <span class="md-ellipsis">
       
-        01. Atomic Design
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="01. Atomic Design">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#atmic-design" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Atmic Design とは
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#02-component-driven-development" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        02. Component-Driven Development
+        01. Component-Driven Development とは
       
     </span>
   </a>
@@ -36017,21 +35991,17 @@
   </aside>
 
 
-<h1 id="ui">UI 設計<a class="headerlink" href="#ui" title="Permanent link">&para;</a></h1>
+<h1 id="component-driven-development">Component-Driven Development<a class="headerlink" href="#component-driven-development" title="Permanent link">&para;</a></h1>
 <h2 id="_1">はじめに<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <p>本サイトにつきまして、<a href="https://hiroki-it.github.io/tech-notebook/">【IT技術の知見】はじめに - 俺の技術ノート</a> をご認識のほど宜しくお願いいたします。</p>
 <p><br></p>
-<h2 id="01-atomic-design">01. Atomic Design<a class="headerlink" href="#01-atomic-design" title="Permanent link">&para;</a></h2>
-<h3 id="atmic-design">Atmic Design とは<a class="headerlink" href="#atmic-design" title="Permanent link">&para;</a></h3>
-<p>UI レンダリングロジックを構成する要素を、5 つのレイヤー (Atoms、Molecules、Organisms、Templates、Pages) に分ける設計方法のこと。</p>
+<h2 id="01-component-driven-development">01. Component-Driven Development とは<a class="headerlink" href="#01-component-driven-development" title="Permanent link">&para;</a></h2>
+<p>UI をコンポーネント単位でボトムアップに開発し、Storybook などで各コンポーネントを独立して確認してから画面に組み立てる開発方法のこと。</p>
 <blockquote>
 <ul>
-<li><a href="https://atomicdesign.bradfrost.com/">Atomic Design by Brad Frost</a></li>
+<li><a href="https://www.componentdriven.org/">Component Driven User Interfaces</a></li>
 </ul>
 </blockquote>
-<p><br></p>
-<h2 id="02-component-driven-development">02. Component-Driven Development<a class="headerlink" href="#02-component-driven-development" title="Permanent link">&para;</a></h2>
-<p>UI をコンポーネント単位でボトムアップに開発し、Storybook などで各コンポーネントを独立して確認してから画面に組み立てる開発方法のこと。</p>
 <p><br></p>
 
   
