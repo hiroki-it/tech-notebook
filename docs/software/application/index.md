@@ -145,6 +145,16 @@ tags:
 
     </div>
 
+!!! cards ":material-palette-swatch-outline: デザインシステム"
+
+    <div class="grid cards compact" markdown>
+
+    - **[デザインシステム](https://hiroki-it.github.io/tech-notebook/software/software_application_architecture_frontend_ui_design_design_system.html)**
+
+      デザイントークンとコンポーネント
+
+    </div>
+
 !!! cards ":material-state-machine: 状態管理"
 
     <div class="grid cards compact" markdown>
