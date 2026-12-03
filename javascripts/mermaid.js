@@ -5,7 +5,7 @@ document$.subscribe(async () => {
     mermaid.initialize({
       startOnLoad: false,
       securityLevel: "strict",
-      theme: "dark",
+      theme: "default",
     });
     mermaidInitialized = true;
   }

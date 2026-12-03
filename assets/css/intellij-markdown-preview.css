@@ -199,3 +199,23 @@ pre.mermaid,
   background-color: #fff !important;
   fill: #fff !important;
 }
+
+/* シーケンス図も、白背景で読めるようにライトテーマの配色にする */
+:is(.mermaid, pre:has(svg)) svg :is(rect.actor, .labelBox, .note) {
+  fill: #fff !important;
+  stroke: #313131 !important;
+}
+
+:is(.mermaid, pre:has(svg)) svg :is(text.actor, text.actor > tspan, .labelText, .labelText > tspan, .loopText, .loopText > tspan, .sectionTitle, .sectionTitle > tspan, .noteText, .noteText > tspan) {
+  fill: #313131 !important;
+  color: #313131 !important;
+}
+
+/* 参加者名にダークテーマ由来の薄い灰色の縁取りが付くため消す */
+:is(.mermaid, pre:has(svg)) svg text.actor {
+  stroke: none !important;
+}
+
+:is(.mermaid, pre:has(svg)) svg :is(.actor-line, .loopLine, .actor-man line, .actor-man circle) {
+  stroke: #313131 !important;
+}
