@@ -149,7 +149,7 @@ tags:
 
     <div class="grid cards compact" markdown>
 
-    - **[状態管理](https://hiroki-it.github.io/tech-notebook/software/software_application_architecture_frontend_state.html)**
+    - **[状態管理](https://hiroki-it.github.io/tech-notebook/software/software_application_architecture_frontend_state_management.html)**
 
       MVVM、Flux、Redux などの状態管理
 

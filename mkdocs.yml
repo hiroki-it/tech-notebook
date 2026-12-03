@@ -214,7 +214,7 @@ nav:
       - ■ フロントエンドアーキテクチャ:
           - フロントエンドアーキテクチャ: software/software_application_architecture_frontend.md
           - UIレンダリングパターン: software/software_application_architecture_frontend_ui_rendering_patterns.md
-          - 状態管理: software/software_application_architecture_frontend_state.md
+          - 状態管理: software/software_application_architecture_frontend_state_management.md
           - UI設計: software/software_application_architecture_frontend_ui_design.md
       - ■ マイクロサービスアーキテクチャ:
           - マイクロサービスアーキテクチャ: software/software_application_architecture_microservices.md
