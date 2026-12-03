@@ -40,39 +40,6 @@ sequenceDiagram
 
 <br>
 
-## 02. フレームワーク／パッケージごとの状態管理関数
-
-フレームワーク／パッケージごとに利用できる主な状態管理関数を示す。
-
-<table>
-  <thead>
-    <tr>
-      <th>フレームワーク／パッケージ</th>
-      <th>状態管理関数</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>React</td>
-      <td><code>useState</code>、<code>useReducer</code>、<code>useRef</code>、<code>useContext</code></td>
-    </tr>
-    <tr>
-      <td>Vue.js</td>
-      <td><code>ref</code>、<code>reactive</code>、<code>computed</code>、<code>watch</code></td>
-    </tr>
-    <tr>
-      <td>Next.js (React と同じ)</td>
-      <td><code>useState</code>、<code>useReducer</code>、<code>useRef</code>、<code>useSyncExternalStore</code>、<code>useContext</code></td>
-    </tr>
-    <tr>
-      <td>Nuxt.js (Vue.js と同じ)</td>
-      <td><code>ref</code>、<code>reactive</code>、<code>computed</code>、<code>watch</code></td>
-    </tr>
-  </tbody>
-</table>
-
-<br>
-
 ## 02. 状態管理が必要／不要な要件
 
 ### 状態管理が必要な要件
@@ -191,7 +158,174 @@ UI で次のように操作している間、カーソルを当てている表�
 
 <br>
 
-## 04. MVP アーキテクチャ
+## 04. フレームワーク／パッケージごとの状態管理関数
+
+フレームワーク／パッケージごとに利用できる主な状態管理関数を示す。
+
+<table>
+  <thead>
+    <tr>
+      <th>フレームワーク／パッケージ</th>
+      <th>状態管理関数</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>フレームワークなし (TypeScript)</td>
+      <td><code>let</code>、クロージャ、<code>Proxy</code>、<code>EventTarget</code></td>
+    </tr>
+    <tr>
+      <td>React</td>
+      <td><code>useState</code>、<code>useReducer</code>、<code>useRef</code>、<code>useContext</code></td>
+    </tr>
+    <tr>
+      <td>Remix (React と同じ)</td>
+      <td><code>useState</code>、<code>useReducer</code>、<code>useRef</code>、<code>useContext</code>、<code>useLoaderData</code>、<code>useFetcher</code>、<code>useNavigation</code>、<code>useRevalidator</code>、<code>useSearchParams</code></td>
+    </tr>
+    <tr>
+      <td>Vue.js</td>
+      <td><code>ref</code>、<code>reactive</code>、<code>computed</code>、<code>watch</code></td>
+    </tr>
+    <tr>
+      <td>Next.js (React と同じ)</td>
+      <td><code>useState</code>、<code>useReducer</code>、<code>useRef</code>、<code>useSyncExternalStore</code>、<code>useContext</code></td>
+    </tr>
+    <tr>
+      <td>Nuxt.js (Vue.js と同じ)</td>
+      <td><code>ref</code>、<code>reactive</code>、<code>computed</code>、<code>watch</code></td>
+    </tr>
+  </tbody>
+</table>
+
+=== "フレームワークなし (TypeScript)"
+
+    ```typescript title="フレームワークなし (TypeScript) の場合の実装例"
+    // 例：src/foo.ts
+
+    // コンポーネント
+    export function FooList(root: HTMLElement, foos: Foo[]) {
+
+      // 状態管理
+      let fooDeleteDialogOpen: Foo["name"] | null = null;
+
+      const setFooDeleteDialogOpen = (name: Foo["name"] | null) => {
+        fooDeleteDialogOpen = name;
+        render();
+      };
+
+      const render = () => {
+        // 中略
+      };
+
+      render();
+    }
+    ```
+
+=== "React"
+
+    ```tsx title="React の場合の実装例"
+    // 例：src/components/FooList.tsx
+
+    // コンポーネント
+    export function FooList({ foos }: { foos: Foo[] }) {
+
+      // 状態管理
+      const [fooDeleteDialogOpen, setFooDeleteDialogOpen] = useState<
+        Foo["name"] | null
+      >(null);
+
+      const [isPending, startTransition] = useTransition();
+
+      return (
+        // 中略
+      );
+    }
+    ```
+
+=== "Remix"
+
+    ```tsx title="Remix の場合の実装例"
+    // 例：app/routes/foo.tsx
+
+    // コンポーネント
+    export default function FooRoute() {
+
+      const { foos } = useTypedLoaderData<typeof loader>();
+
+      // 状態管理
+      const [fooDeleteDialogOpen, setFooDeleteDialogOpen] = useState<
+        Foo["name"] | null
+      >(null);
+
+      const fetcher = useFetcher();
+
+      return (
+        // 中略
+      );
+    }
+    ```
+
+=== "Next.js"
+
+    ```tsx title="Next.js の場合の実装例"
+    // 例：app/foo/foo-list.tsx
+    "use client";
+
+    // コンポーネント
+    export function FooList({ foos }: { foos: Foo[] }) {
+
+      // 状態管理
+      const [fooDeleteDialogOpen, setFooDeleteDialogOpen] = useState<
+        Foo["name"] | null
+      >(null);
+
+      const [isPending, startTransition] = useTransition();
+
+      return (
+        // 中略
+      );
+    }
+    ```
+
+=== "Vue.js"
+
+    ```html title="Vue.js の場合の実装例"
+    <!-- 例：src/components/FooList.vue -->
+
+    <!-- コンポーネント -->
+    <script setup lang="ts">
+    defineProps<{ foos: Foo[] }>();
+
+    // 状態管理
+    const fooDeleteDialogOpen = ref<Foo["name"] | null>(null);
+    </script>
+
+    <template>
+      <!-- 中略 -->
+    </template>
+    ```
+
+=== "Nuxt.js"
+
+    ```html title="Nuxt.js の場合の実装例"
+    <!-- 例：pages/foo.vue -->
+
+    <!-- コンポーネント -->
+    <script setup lang="ts">
+    const { data: foos } = await useFetch<Foo[]>("/api/foos");
+
+    // 状態管理
+    const fooDeleteDialogOpen = ref<Foo["name"] | null>(null);
+    </script>
+
+    <template>
+      <!-- 中略 -->
+    </template>
+    ```
+
+<br>
+
+## 05. MVP アーキテクチャ
 
 ### MVP アーキテクチャとは
 
@@ -203,7 +337,7 @@ UI で次のように操作している間、カーソルを当てている表�
 
 <br>
 
-## 05. MVVM アーキテクチャ
+## 06. MVVM アーキテクチャ
 
 ### MVVM アーキテクチャとは
 
@@ -233,19 +367,19 @@ Vue.js では、意識せずに MVVM アーキテクチャで実装できるよ�
 
 <br>
 
-## 06. Flux アーキテクチャ
+## 07. Flux アーキテクチャ
 
 Action、Dispatcher、Store、View の間でデータを一方向に流し、状態を管理する。
 
 <br>
 
-## 07. Redux アーキテクチャ
+## 08. Redux アーキテクチャ
 
 Flux アーキテクチャをもとに、アプリケーション全体の状態を単一の Store で管理し、Action を受け取った Reducer が新しい状態を返すことで状態を更新する。
 
 <br>
 
-## 08. アンチパターン
+## 09. アンチパターン
 
 ### 状態を直接書き換えない
 
