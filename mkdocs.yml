@@ -215,7 +215,8 @@ nav:
           - フロントエンドアーキテクチャ: software/software_application_architecture_frontend.md
           - UIレンダリングパターン: software/software_application_architecture_frontend_ui_rendering_patterns.md
           - 状態管理: software/software_application_architecture_frontend_state_management.md
-          - UI設計: software/software_application_architecture_frontend_ui_design.md
+          - Atomic Design: software/software_application_architecture_frontend_ui_design_atomic_design.md
+          - Component-Driven Development: software/software_application_architecture_frontend_ui_design_component_driven_development.md
           - デザインシステム: software/software_application_architecture_frontend_ui_design_design_system.md
       - ■ マイクロサービスアーキテクチャ:
           - マイクロサービスアーキテクチャ: software/software_application_architecture_microservices.md

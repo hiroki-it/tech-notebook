@@ -135,13 +135,23 @@ tags:
 
     </div>
 
-!!! cards ":material-palette-outline: UI 設計"
+!!! cards ":material-palette-outline: Atomic Design"
 
     <div class="grid cards compact" markdown>
 
-    - **[UI 設計](https://hiroki-it.github.io/tech-notebook/software/software_application_architecture_frontend_ui_design.html)**
+    - **[Atomic Design](https://hiroki-it.github.io/tech-notebook/software/software_application_architecture_frontend_ui_design_atomic_design.html)**
 
-      Atomic Design と Component-Driven Development
+      Atoms、Molecules、Organisms、Templates、Pages の 5 つのレイヤー
+
+    </div>
+
+!!! cards ":material-puzzle-outline: Component-Driven Development"
+
+    <div class="grid cards compact" markdown>
+
+    - **[Component-Driven Development](https://hiroki-it.github.io/tech-notebook/software/software_application_architecture_frontend_ui_design_component_driven_development.html)**
+
+      コンポーネント単位のボトムアップな開発方法
 
     </div>
 
