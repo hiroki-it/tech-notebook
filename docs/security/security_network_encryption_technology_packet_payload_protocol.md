@@ -414,13 +414,15 @@ IPsec では、元の IP ヘッダーを含むデータに ESP トレーラを�
 
 ### VPN：Virtual Private Network (仮想プライベートネットワーク)
 
-#### ▼ VPN とは
-
-![vpn_between_network](https://raw.githubusercontent.com/hiroki-it/tech-notebook-images/master/images/security/vpn_between_network.png)
+#### ▼ 拠点間 VPN（サイト間 VPN）
 
 異なるネットワーク間で安全な通信をするための仕組み。
 
-異なるネットワーク内の特定のアプリケーションにのみと通信できるリモートデスクトッププロトコルよりも、広範囲に通信できる。
+![vpn_between_network](https://raw.githubusercontent.com/hiroki-it/tech-notebook-images/master/images/security/vpn_between_network.png)
+
+#### ▼ リモートアクセス VPN（クライアント VPN）
+
+利用者の端末から別のネットワークに接続し、リモートデスクトッププロトコルよりも広い範囲のサーバーやサービスと通信できる仕組み。
 
 <table>
   <thead>
@@ -458,7 +460,7 @@ IPsec では、元の IP ヘッダーを含むデータに ESP トレーラを�
 > - https://www.netmotionsoftware.com/ja/blog/connectivity/jpn-5-vpn-protocols
 > - [クラウドセキュリティ ソリューション Zscaler](https://www.iim.co.jp/products/zscaler/zpa/)
 
-#### ▼ アプリケーションデータの暗号化/復号
+##### ▼ アプリケーションデータの暗号化/復号
 
 リクエスト時、SSL/TLS プロトコルによって通信は暗号化され、接続先のネットワーク内にある VPN ゲートウェイというプロキシサーバーで復号される。
 
