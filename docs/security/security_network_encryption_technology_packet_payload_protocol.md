@@ -414,13 +414,13 @@ IPsec では、元の IP ヘッダーを含むデータに ESP トレーラを�
 
 ### VPN：Virtual Private Network (仮想プライベートネットワーク)
 
-#### ▼ 拠点間 VPN（サイト間 VPN）
+#### ▼ サイト間 VPN
 
 異なるネットワーク間で安全な通信をするための仕組み。
 
 ![vpn_between_network](https://raw.githubusercontent.com/hiroki-it/tech-notebook-images/master/images/security/vpn_between_network.png)
 
-#### ▼ リモートアクセス VPN（クライアント VPN）
+#### ▼ リモートアクセス VPN
 
 利用者の端末から別のネットワークに接続し、リモートデスクトッププロトコルよりも広い範囲のサーバーやサービスと通信できる仕組み。
 
