@@ -420,6 +420,14 @@ IPsec では、元の IP ヘッダーを含むデータに ESP トレーラを�
 
 ![vpn_between_network](https://raw.githubusercontent.com/hiroki-it/tech-notebook-images/master/images/security/vpn_between_network.png)
 
+| 要素 | AWS Site-to-Site VPN の場合 | Fortinet の場合 |
+| --- | --- | --- |
+| 拠点 A のネットワーク | Amazon VPC | 拠点内ネットワーク |
+| 拠点 A の VPN ゲートウェイ | Virtual Private Gateway または AWS Transit Gateway | FortiGate |
+| VPN トンネル | IPsec | IPsec |
+| 拠点 B の VPN ゲートウェイ | Customer Gateway Device | FortiGate |
+| 拠点 B のネットワーク | On-premises network | 拠点内ネットワーク |
+
 #### ▼ リモートアクセス VPN
 
 利用者の端末から別のネットワークに接続し、リモートデスクトッププロトコルよりも広い範囲のサーバーやサービスと通信できる仕組み。
@@ -428,7 +436,7 @@ IPsec では、元の IP ヘッダーを含むデータに ESP トレーラを�
   <thead>
     <tr>
       <th>要素</th>
-      <th>Forti の場合</th>
+      <th>Fortinet の場合</th>
       <th>OpenVPN の場合</th>
       <th>Zscaler の場合</th>
     </tr>
