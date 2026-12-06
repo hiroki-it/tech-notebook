@@ -423,7 +423,7 @@ IPsec では、元の IP ヘッダーを含むデータに ESP トレーラを�
 | 要素 | AWS Site-to-Site VPN の場合 | Fortinet の場合 |
 | --- | --- | --- |
 | 拠点 A のネットワーク | Amazon VPC | 拠点内ネットワーク |
-| 拠点 A の VPN ゲートウェイ | Virtual Private Gateway または AWS Transit Gateway | FortiGate |
+| 拠点 A の VPN ゲートウェイ | AWS Virtual Private Gateway または AWS Transit Gateway | FortiGate |
 | VPN トンネル | IPsec | IPsec |
 | 拠点 B の VPN ゲートウェイ | Customer Gateway Device | FortiGate |
 | 拠点 B のネットワーク | On-premises network | 拠点内ネットワーク |
