@@ -27,6 +27,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS Lambdaでアクティブトレースを有効にすると、関数の実行に関するセグメントがAWS X-Rayに送信される。
+
 ```mermaid
 flowchart LR
     n1("AWS Lambda")

@@ -25,6 +25,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS CloudFormationは、テンプレートの定義に従ってAmazon EC2インスタンスを作成する。
+
 ```mermaid
 flowchart LR
     n1("AWS CloudFormation")

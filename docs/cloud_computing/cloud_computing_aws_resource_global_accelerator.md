@@ -25,6 +25,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS Global Acceleratorは、エッジロケーションで受け付けた接続をAWSのネットワーク経由でAWS ALBに転送する。
+
 ```mermaid
 flowchart LR
     n1("AWS Global Accelerator")

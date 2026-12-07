@@ -26,6 +26,8 @@ Amazon RDS をよりマネージドにした AWS リソースである。
 
 ## 02. 仕組み
 
+Amazon ECS上のアプリケーションは、Amazon Auroraのクラスターエンドポイントでデータを読み書きし、リーダーエンドポイントで読み取る。
+
 ```mermaid
 flowchart LR
     n1("Amazon ECS")

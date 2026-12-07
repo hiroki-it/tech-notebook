@@ -25,6 +25,8 @@ tags:
 
 ## 02. 仕組み
 
+Amazon S3では、AWS KMSから取得したデータキーを使ってオブジェクトを暗号化できる。
+
 ```mermaid
 flowchart LR
     n1("Amazon S3")

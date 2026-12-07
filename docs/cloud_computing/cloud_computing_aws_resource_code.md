@@ -43,6 +43,8 @@ CodeCommit は、他のコード管理サービスで代用できる。
 
 ## 02. 仕組み
 
+AWS CodePipelineがAWS CodeBuildのビルドを開始し、生成された成果物をAmazon S3に保存する。
+
 ```mermaid
 flowchart LR
     n1("AWS CodePipeline")

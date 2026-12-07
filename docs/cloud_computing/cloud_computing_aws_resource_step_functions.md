@@ -23,6 +23,8 @@ AWS サービスを組み合わせて、ワークフローエンジンを作成�
 
 ## 02. 仕組み
 
+AWS Step Functionsでは、ステートマシンのTaskステートからAWS Lambdaの関数を呼び出し、処理結果を受け取れる。
+
 ```mermaid
 flowchart LR
     n1("AWS Step Functions")

@@ -23,6 +23,10 @@ AWS が提供するマネージドな ETL サービスであり、ソースか�
 
 ## 02. 仕組み
 
+AWS Glueのジョブは、Amazon S3の入力バケットからデータを取得する。
+
+Sparkで変換したデータをAmazon S3の出力バケットに書き込む。
+
 ```mermaid
 flowchart LR
     n1("AWS Glue")

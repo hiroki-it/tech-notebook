@@ -24,6 +24,8 @@ AWS リソースをコマンドラインから操作し、スクリプトで操�
 
 ## 02. 仕組み
 
+AWS CLIでは、AWS STSでIAMロールの一時認証情報を取得し、ロールに付与された権限でAmazon S3のオブジェクトを取得できる。
+
 ```mermaid
 flowchart LR
     n1("AWS STS")

@@ -25,6 +25,10 @@ Kubernetes のコントロールプレーンを AWS が管理し、コンテナ�
 
 ## 02. 仕組み
 
+AWS ALBは、Amazon EKS上のアプリケーションにリクエストを転送する。
+
+アプリケーションのコンテナは、ワーカーノードのAmazon EC2上で動作する。
+
 ```mermaid
 flowchart LR
     n1("AWS ALB")

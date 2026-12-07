@@ -29,6 +29,10 @@ Kubernetes のシークレットの概念が取り入れられている。
 
 ## 02. 仕組み
 
+AWS Lambdaの関数は、GetSecretValue APIを使ってAWS Secrets Managerからシークレットを取得する。
+
+AWS Secrets Managerは値の復号にAWS KMSを使う。
+
 ```mermaid
 flowchart LR
     n1("AWS Lambda")

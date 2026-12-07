@@ -29,6 +29,8 @@ tags:
 
 ## 02. 仕組み
 
+Amazon Route 53のホストゾーンにエイリアスレコードを設定すると、ドメイン名の問い合わせに対してAWS ALBのアドレスを返せる。
+
 ```mermaid
 flowchart LR
     n1("Amazon Route 53")

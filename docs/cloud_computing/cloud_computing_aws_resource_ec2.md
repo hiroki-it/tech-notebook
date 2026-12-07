@@ -31,6 +31,8 @@ tags:
 
 ## 02. 仕組み
 
+Amazon EC2インスタンスの起動時に、Amazon EBSのボリュームをルートボリュームとしてアタッチできる。
+
 ```mermaid
 flowchart LR
     n1("Amazon EC2")

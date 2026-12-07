@@ -25,6 +25,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS ALBはヘルスチェックの結果に基づいて、正常なAmazon EC2インスタンスにリクエストを転送する。
+
 ```mermaid
 flowchart LR
     n1("AWS ALB")

@@ -24,6 +24,10 @@ AWS が提供するマネージドな RDB であり、DB エンジンとして A
 
 ## 02. 仕組み
 
+Amazon EC2上のアプリケーションは、Amazon RDSのDBインスタンスにSQLクエリを送信する。
+
+DBインスタンスのメトリクスはAmazon CloudWatchで確認できる。
+
 ```mermaid
 flowchart LR
     n1("Amazon EC2")

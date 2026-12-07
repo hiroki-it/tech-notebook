@@ -28,6 +28,10 @@ tags:
 
 ## 02. 仕組み
 
+Amazon S3にオブジェクトが作成されると、イベント通知でAWS Lambdaの関数を呼び出せる。
+
+関数の実行ログはAmazon CloudWatch Logsに出力される。
+
 ```mermaid
 flowchart LR
     n1("Amazon S3")

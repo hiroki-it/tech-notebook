@@ -70,6 +70,10 @@ tags:
 
 ## 02. 仕組み
 
+Amazon CloudFrontが受け付けたHTTPリクエストをAWS WAFで検査する。
+
+AWS WAFはWeb ACLのルールに従ってリクエストを許可またはブロックする。
+
 ```mermaid
 flowchart LR
     n1("Amazon CloudFront")

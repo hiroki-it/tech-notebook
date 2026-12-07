@@ -27,6 +27,8 @@ tags:
 
 ## 02. 仕組み
 
+Amazon SESの設定セットを使うと、配信結果やバウンスのイベントをAmazon SNSのトピックに発行できる。
+
 ```mermaid
 flowchart LR
     n1("Amazon SES")

@@ -75,6 +75,8 @@ AWS リソースごとにセキュリティを考慮する。
 
 ## 02. 仕組み
 
+AWS ALBとAWS WAFを組み合わせると、Web ACLのルールに従ってHTTPリクエストを許可またはブロックできる。
+
 ```mermaid
 flowchart LR
     n1("AWS ALB")

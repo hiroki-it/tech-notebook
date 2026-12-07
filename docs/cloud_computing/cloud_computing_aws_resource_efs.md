@@ -29,6 +29,8 @@ tags:
 
 ## 02. 仕組み
 
+Amazon EC2インスタンスは、Amazon EFSのファイルシステムをNFSでマウントしてファイルを読み書きする。
+
 ```mermaid
 flowchart LR
     n1("Amazon EC2")

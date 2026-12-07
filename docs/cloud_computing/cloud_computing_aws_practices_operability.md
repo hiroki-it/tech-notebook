@@ -25,6 +25,10 @@ tags:
 
 ## 02. 仕組み
 
+Amazon ECSのコンテナログをAmazon CloudWatchに送信する。
+
+ログからメトリクスを生成し、アラームでしきい値の超過を検知できる。
+
 ```mermaid
 flowchart LR
     n1("Amazon ECS")

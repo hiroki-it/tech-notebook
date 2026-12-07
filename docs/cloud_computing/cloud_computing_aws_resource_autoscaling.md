@@ -31,6 +31,8 @@ AWS ALB を使用して、起動テンプレートを基にした Amazon EC2 の
 
 ## 02. 仕組み
 
+Amazon CloudWatchのアラームをきっかけに、Amazon EC2 Auto Scalingがインスタンスを起動または終了する。
+
 ```mermaid
 flowchart LR
     n1("Amazon CloudWatch")

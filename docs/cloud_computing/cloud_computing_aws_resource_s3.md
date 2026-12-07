@@ -23,6 +23,10 @@ tags:
 
 ## 02. 仕組み
 
+AWS Lambdaの関数は、PutObject APIでAmazon S3のバケットにオブジェクトを保存する。
+
+保存時の暗号化にはAWS KMSのキーを使用できる。
+
 ```mermaid
 flowchart LR
     n1("AWS Lambda")

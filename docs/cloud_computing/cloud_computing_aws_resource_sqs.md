@@ -59,6 +59,8 @@ AWS のクラウドメッセージブローカー (例：AWS MQ) よりも機能
 
 ## 02. 仕組み
 
+Amazon SNSからAmazon SQSのキューに配信されたメッセージは、イベントソースマッピングを通じてAWS Lambdaの関数に渡される。
+
 ```mermaid
 flowchart LR
     n1("Amazon SNS")

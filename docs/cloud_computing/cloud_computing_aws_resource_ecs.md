@@ -82,6 +82,8 @@ tags:
 
 ## 02. 仕組み
 
+Amazon ECSのサービスがタスクを起動すると、タスク定義で指定したコンテナイメージをAmazon ECRから取得する。
+
 ```mermaid
 flowchart LR
     n1("Amazon ECS")

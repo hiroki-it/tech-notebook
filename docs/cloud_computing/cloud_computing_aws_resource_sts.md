@@ -25,6 +25,10 @@ tags:
 
 ## 02. 仕組み
 
+AWS STSは、引き受けたIAMロールの一時認証情報を発行する。
+
+その認証情報を使い、ロールに付与された権限でAmazon S3にアクセスできる。
+
 ```mermaid
 flowchart LR
     n1("AWS STS")

@@ -26,6 +26,10 @@ tags:
 
 ## 02. 仕組み
 
+Amazon API Gatewayは、受信したリクエストをイベントとしてAWS Lambdaの関数に渡す。
+
+ハンドラの実行ログはAmazon CloudWatch Logsに出力される。
+
 ```mermaid
 flowchart LR
     n1("Amazon API Gateway")

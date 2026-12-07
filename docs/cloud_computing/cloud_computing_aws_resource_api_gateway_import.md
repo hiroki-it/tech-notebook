@@ -28,6 +28,10 @@ Amazon API Gateway のインポートに当たり、OpenAPI の `yaml` ファイ
 
 ## 02. 仕組み
 
+OpenAPIの定義に従ってAmazon API GatewayのVPCリンク統合を設定する。
+
+受信したリクエストはAWS ALBを経由してAmazon ECSのタスクに転送される。
+
 ```mermaid
 flowchart LR
     n1("Amazon API Gateway")

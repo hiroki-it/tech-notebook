@@ -57,6 +57,8 @@ AWS のクラウドメッセージブローカー (例：AWS MQ) よりも機能
 
 ## 02. 仕組み
 
+Amazon EventBridgeは、ルールのイベントパターンに一致したイベントをAWS Lambdaの関数に渡す。
+
 ```mermaid
 flowchart LR
     n1("Amazon EventBridge")

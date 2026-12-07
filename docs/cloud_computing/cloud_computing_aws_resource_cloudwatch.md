@@ -25,6 +25,10 @@ tags:
 
 ## 02. 仕組み
 
+Amazon EC2のCPU使用率は、Amazon CloudWatchのメトリクスとして確認できる。
+
+アラームを設定すると、しきい値の超過を検知できる。
+
 ```mermaid
 flowchart LR
     n1("Amazon EC2")

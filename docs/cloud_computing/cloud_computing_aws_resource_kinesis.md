@@ -25,6 +25,8 @@ tags:
 
 ## 02. 仕組み
 
+Amazon Kinesisのデータストリームのレコードは、イベントソースマッピングを通じてAWS Lambdaの関数にバッチで渡される。
+
 ```mermaid
 flowchart LR
     n1("Amazon Kinesis")

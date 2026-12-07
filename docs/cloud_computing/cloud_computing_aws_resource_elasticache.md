@@ -36,6 +36,8 @@ Redis をキャッシュエンジンとして使用し、インメモリデー�
 
 ## 02. 仕組み
 
+Amazon ECSのタスクで動くアプリケーションは、Amazon ElastiCacheに接続してキャッシュを読み書きする。
+
 ```mermaid
 flowchart LR
     n1("Amazon ECS")

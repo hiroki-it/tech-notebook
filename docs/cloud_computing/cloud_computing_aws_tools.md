@@ -27,6 +27,8 @@ tags:
 
 ## 02. 仕組み
 
+分散ロードテストでは、AWS LambdaがAmazon ECSのFargateタスクを起動し、テスト結果をAmazon S3に保存する。
+
 ```mermaid
 flowchart LR
     n1("AWS Lambda")

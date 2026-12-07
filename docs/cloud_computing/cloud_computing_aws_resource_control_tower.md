@@ -28,6 +28,8 @@ Control Tower は、AWS Organizations、IdentityCenter (AWS SSO の後継)、Acc
 
 ## 02. 仕組み
 
+AWS Control Towerは、AWS OrganizationsのCreateAccount APIを呼び出してメンバーアカウントを作成する。
+
 ```mermaid
 flowchart LR
     n1("AWS Control Tower")

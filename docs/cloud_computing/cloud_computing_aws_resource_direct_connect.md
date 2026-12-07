@@ -31,6 +31,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS Direct Connectのプライベート仮想インターフェースは、仮想プライベートゲートウェイを経由してAmazon VPCへトラフィックを転送する。
+
 ```mermaid
 flowchart LR
     n1("AWS Direct Connect")

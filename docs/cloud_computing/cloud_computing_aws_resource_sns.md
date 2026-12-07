@@ -55,6 +55,8 @@ AWS のクラウドメッセージブローカー (例：AWS MQ) よりも機能
 
 ## 02. 仕組み
 
+Amazon SNSのトピックは、サブスクリプションに登録したAmazon SQSのキューへメッセージを配信する。
+
 ```mermaid
 flowchart LR
     n1("Amazon SNS")

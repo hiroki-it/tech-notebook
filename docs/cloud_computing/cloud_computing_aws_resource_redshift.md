@@ -28,6 +28,8 @@ DB よりも柔軟性の高い保管形式で、データレイク (例：Amazon
 
 ## 02. 仕組み
 
+Amazon Redshiftでは、COPYコマンドでAmazon S3のデータを並列にロードできる。
+
 ```mermaid
 flowchart LR
     n1("Amazon S3")

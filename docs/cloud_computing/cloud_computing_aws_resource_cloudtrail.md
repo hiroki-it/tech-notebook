@@ -27,6 +27,8 @@ Amazon CloudWatch と連携もできる。
 
 ## 02. 仕組み
 
+AWS CloudTrailの証跡は、記録したイベントをログファイルとしてAmazon S3のバケットに配信する。
+
 ```mermaid
 flowchart LR
     n1("AWS CloudTrail")

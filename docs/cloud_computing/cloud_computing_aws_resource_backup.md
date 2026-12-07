@@ -23,6 +23,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS Backupはバックアッププランに従ってAmazon EBSのスナップショットを取得し、復旧ポイントをバックアップボールトに格納する。
+
 ```mermaid
 flowchart LR
     n1("AWS Backup")

@@ -26,6 +26,8 @@ tags:
 
 ## 02. 仕組み
 
+リクエスト駆動型の構成では、AWS ALBがHTTPリクエストをAmazon ECSのサービスへ転送する。
+
 ```mermaid
 flowchart LR
     n1("AWS ALB")

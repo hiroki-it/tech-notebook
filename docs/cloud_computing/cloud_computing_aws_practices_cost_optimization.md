@@ -63,6 +63,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS Cost and Usage ReportをAmazon S3に出力すると、Amazon Athenaで使用量とコストを集計できる。
+
 ```mermaid
 flowchart LR
     n1("AWS Billing and Cost Management")

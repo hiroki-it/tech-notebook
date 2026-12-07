@@ -25,6 +25,10 @@ tags:
 
 ## 02. 仕組み
 
+AWS AmplifyでホストするフロントエンドからAWS AppSyncのGraphQL APIを呼び出す。
+
+AWS AppSyncはリクエストに応じてAmazon DynamoDBの項目を読み書きする。
+
 ```mermaid
 flowchart LR
     n1("AWS Amplify")

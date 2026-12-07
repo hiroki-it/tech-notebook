@@ -34,6 +34,8 @@ EKS の場合、Amazon VPC (`L3`) 上に Amazon VPC CNI を配置することに
 
 ## 02. 仕組み
 
+Amazon EC2からAmazon S3への通信は、Amazon VPCのルートテーブルに従い、ゲートウェイ型VPCエンドポイントを経由して転送できる。
+
 ```mermaid
 flowchart LR
     n1("Amazon EC2")

@@ -25,6 +25,8 @@ tags:
 
 ## 02. 仕組み
 
+Amazon S3がAWS KMSにデータキーの生成をリクエストすると、AWS KMSは平文と暗号化済みのデータキーを返す。
+
 ```mermaid
 flowchart LR
     n1("Amazon S3")

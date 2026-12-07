@@ -23,6 +23,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS Certificate Managerで発行した証明書をAWS ALBのHTTPSリスナーに設定すると、AWS ALBでTLSを終端できる。
+
 ```mermaid
 flowchart LR
     n1("AWS Certificate Manager")

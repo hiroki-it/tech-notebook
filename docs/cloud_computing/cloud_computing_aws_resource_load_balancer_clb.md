@@ -24,6 +24,8 @@ tags:
 
 ## 02. 仕組み
 
+AWS CLBは、ヘルスチェックに合格したAmazon EC2インスタンスに接続を振り分ける。
+
 ```mermaid
 flowchart LR
     n1("AWS CLB")

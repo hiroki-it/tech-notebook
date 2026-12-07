@@ -25,6 +25,8 @@ Fluent Bit や Fluentd を使用し、Amazon ECS のコンテナログを AWS �
 
 ## 02. 仕組み
 
+Amazon ECSのタスクは、FireLensを使ってコンテナのログをAmazon CloudWatch Logsのロググループへ転送できる。
+
 ```mermaid
 flowchart LR
     n1("Amazon ECS")

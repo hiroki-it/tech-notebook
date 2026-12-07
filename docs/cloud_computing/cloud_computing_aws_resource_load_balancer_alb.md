@@ -30,6 +30,8 @@ Amazon EC2 へのリクエストをバランスよく分配することで、サ
 
 ## 02. 仕組み
 
+AWS ALBは、リスナールールに従ってターゲットグループを選び、正常なAmazon EC2インスタンスにリクエストを転送する。
+
 ```mermaid
 flowchart LR
     n1("AWS ALB")

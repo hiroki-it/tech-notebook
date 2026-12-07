@@ -23,6 +23,8 @@ Gmail、サンダーバード、Yahoo メールなどと同類のメール管理
 
 ## 02. 仕組み
 
+Amazon WorkMailは、メールユーザーの情報をAWS Directory Serviceのディレクトリから参照する。
+
 ```mermaid
 flowchart LR
     n1("Amazon WorkMail")

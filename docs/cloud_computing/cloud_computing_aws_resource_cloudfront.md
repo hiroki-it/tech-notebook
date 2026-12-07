@@ -35,6 +35,8 @@ VPC の外側 (パブリックネットワーク) に配置されている。
 
 ## 02. 仕組み
 
+Amazon CloudFrontは、エッジのキャッシュにオブジェクトがない場合に、オリジンのAmazon S3から取得する。
+
 ```mermaid
 flowchart LR
     n1("Amazon CloudFront")
