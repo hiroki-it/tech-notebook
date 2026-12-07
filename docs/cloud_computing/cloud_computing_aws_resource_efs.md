@@ -29,6 +29,8 @@ tags:
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 Amazon EC2インスタンスは、Amazon EFSのファイルシステムをNFSでマウントしてファイルを読み書きする。
 
 ```mermaid

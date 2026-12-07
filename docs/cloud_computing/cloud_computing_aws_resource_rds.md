@@ -24,6 +24,8 @@ AWS が提供するマネージドな RDB であり、DB エンジンとして A
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 Amazon EC2上のアプリケーションは、Amazon RDSのDBインスタンスにSQLクエリを送信する。
 
 DBインスタンスのメトリクスはAmazon CloudWatchで確認できる。

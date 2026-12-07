@@ -25,6 +25,8 @@ AWS リソースの所有と利用料金の請求を管理し、リソースへ�
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 AWS Organizationsで管理するメンバーアカウントのAPI操作は、AWS CloudTrailの組織の証跡にまとめて記録できる。
 
 ```mermaid

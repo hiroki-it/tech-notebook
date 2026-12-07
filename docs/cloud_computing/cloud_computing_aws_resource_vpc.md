@@ -34,16 +34,18 @@ EKS の場合、Amazon VPC (`L3`) 上に Amazon VPC CNI を配置することに
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 Amazon EC2からAmazon S3への通信は、Amazon VPCのルートテーブルに従い、ゲートウェイ型VPCエンドポイントを経由して転送できる。
 
 ```mermaid
 flowchart LR
-    n1("Amazon EC2")
-    n2("Amazon VPC")
+    subgraph vpc["Amazon VPC"]
+        n1("Amazon EC2")
+    end
     n3("Amazon S3")
 
-    n1 -->|サブネットのルートテーブルに従い S3 宛ての通信を送る| n2
-    n2 -->|ゲートウェイ型 VPC エンドポイントを経由してバケットに接続する| n3
+    n1 -->|ルートテーブルに従いゲートウェイ型 VPC エンドポイントを経由して接続する| n3
 ```
 
 ## 03. セットアップ

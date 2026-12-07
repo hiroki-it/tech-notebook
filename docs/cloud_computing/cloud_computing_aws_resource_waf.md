@@ -70,6 +70,8 @@ tags:
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 Amazon CloudFrontが受け付けたHTTPリクエストをAWS WAFで検査する。
 
 AWS WAFはWeb ACLのルールに従ってリクエストを許可またはブロックする。

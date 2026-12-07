@@ -25,18 +25,24 @@ Kubernetes のコントロールプレーンを AWS が管理し、コンテナ�
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 AWS ALBは、Amazon EKS上のアプリケーションにリクエストを転送する。
 
 アプリケーションのコンテナは、ワーカーノードのAmazon EC2上で動作する。
 
 ```mermaid
 flowchart LR
-    n1("AWS ALB")
-    n2("Amazon EKS")
-    n3("Amazon EC2")
+    alb("AWS ALB")
+    subgraph eks["Amazon EKS"]
+        control("コントロールプレーン")
+        subgraph ec2["Amazon EC2 ワーカーノード"]
+            pod("アプリケーションの Pod")
+        end
+    end
 
-    n1 -->|リクエストを EKS 上のアプリケーションに転送する| n2
-    n2 -->|ワーカーノードでコンテナを実行する| n3
+    alb -->|リクエストを転送する| pod
+    control -->|ワーカーノードへの配置を決める| pod
 ```
 
 ### コントロールプレーン

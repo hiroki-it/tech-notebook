@@ -26,15 +26,20 @@ Amazon RDS をよりマネージドにした AWS リソースである。
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 Amazon ECS上のアプリケーションは、Amazon Auroraのクラスターエンドポイントでデータを読み書きし、リーダーエンドポイントで読み取る。
 
 ```mermaid
 flowchart LR
-    n1("Amazon ECS")
-    n2("Amazon Aurora")
+    ecs("Amazon ECS")
+    subgraph aurora["Amazon Aurora"]
+        writer("ライター")
+        reader("リーダー")
+    end
 
-    n1 -->|クラスターエンドポイントに接続して読み書きする| n2
-    n1 -->|リーダーエンドポイントに接続して読み取る| n2
+    ecs -->|クラスターエンドポイント経由で読み書きする| writer
+    ecs -->|リーダーエンドポイント経由で読み取る| reader
 ```
 
 ### DB クラスター

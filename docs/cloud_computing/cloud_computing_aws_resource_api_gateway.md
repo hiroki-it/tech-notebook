@@ -31,6 +31,8 @@ tags:
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 Amazon API Gatewayがリクエストに応じてAWS Lambdaの関数を呼び出す。
 
 関数はAmazon DynamoDBの項目を読み書きする。

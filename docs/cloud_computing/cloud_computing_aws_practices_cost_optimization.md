@@ -63,6 +63,8 @@ tags:
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 AWS Cost and Usage ReportをAmazon S3に出力すると、Amazon Athenaで使用量とコストを集計できる。
 
 ```mermaid

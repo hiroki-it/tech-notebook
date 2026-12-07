@@ -25,6 +25,8 @@ SNS を経由して、Amazon CloudWatch からの通知をチャットアプリ�
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 Amazon CloudWatchのアラームが状態の変化をAmazon SNSに発行し、Amazon SNSがAWS Chatbotに通知を配信する。
 
 ```mermaid

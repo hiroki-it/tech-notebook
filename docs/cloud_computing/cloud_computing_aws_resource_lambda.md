@@ -28,6 +28,8 @@ tags:
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 Amazon S3にオブジェクトが作成されると、イベント通知でAWS Lambdaの関数を呼び出せる。
 
 関数の実行ログはAmazon CloudWatch Logsに出力される。

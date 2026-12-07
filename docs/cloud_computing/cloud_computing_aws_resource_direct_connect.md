@@ -31,12 +31,16 @@ tags:
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 AWS Direct Connectのプライベート仮想インターフェースは、仮想プライベートゲートウェイを経由してAmazon VPCへトラフィックを転送する。
 
 ```mermaid
 flowchart LR
     n1("AWS Direct Connect")
-    n2("Amazon VPC")
+    subgraph vpc["Amazon VPC"]
+        n2("Amazon EC2")
+    end
 
     n1 -->|プライベート仮想インターフェースと仮想プライベートゲートウェイを経由して転送する| n2
 ```

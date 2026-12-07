@@ -23,14 +23,20 @@ tags:
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 AWS Backupはバックアッププランに従ってAmazon EBSのスナップショットを取得し、復旧ポイントをバックアップボールトに格納する。
 
 ```mermaid
 flowchart LR
-    n1("AWS Backup")
-    n2("Amazon EBS")
+    ebs("Amazon EBS")
+    subgraph backup["AWS Backup"]
+        plan("バックアッププラン")
+        vault("バックアップボールト")
+    end
 
-    n1 -->|バックアッププランに従ってボリュームのスナップショットを取得し、復旧ポイントをボールトに格納する| n2
+    plan -->|スケジュールに従ってスナップショットを取得する| ebs
+    ebs -->|スナップショットを復旧ポイントとして格納する| vault
 ```
 
 ## 03. セットアップ

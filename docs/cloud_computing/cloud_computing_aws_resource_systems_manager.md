@@ -25,6 +25,8 @@ AWS やオンプレミスのサーバーを管理し、設定情報の保管、�
 
 ## 02. 仕組み
 
+### AWS サービスの連携例
+
 AWS Systems ManagerのRun Commandは、ドキュメントに定義したコマンドをAmazon EC2インスタンスで実行する。
 
 実行結果はAmazon S3に保存できる。
