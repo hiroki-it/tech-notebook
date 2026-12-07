@@ -27,6 +27,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Lambda")
+    n2("AWS X-Ray")
+
+    n1 -->|アクティブトレースのセグメントを送信する| n2
+```
+
 ### 計装パッケージ
 
 - X-Ray SDK (X-Ray デーモンに送る場合)

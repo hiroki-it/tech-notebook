@@ -29,6 +29,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon Route 53")
+    n2("AWS ALB")
+
+    n1 -->|エイリアスレコードで名前解決先に指定する| n2
+```
+
 ![route53_name-resolution](https://raw.githubusercontent.com/hiroki-it/tech-notebook-images/master/images/cloud_computing/route53_name-resolution.png)
 
 1. クライアント PC は、`www.example.com` にマッピングされる IP アドレスのキャッシュを検索する。キャッシュが無ければ、クライアント PC はドメイン名をキャッシュ DNS サーバーに問い合わせる。

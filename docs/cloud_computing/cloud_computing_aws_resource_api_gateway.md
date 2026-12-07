@@ -31,6 +31,16 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon API Gateway")
+    n2("AWS Lambda")
+    n3("Amazon DynamoDB")
+
+    n1 -->|リクエストに応じて呼び出す| n2
+    n2 -->|データを読み書きする| n3
+```
+
 ### リクエスト処理の構成
 
 Amazon API Gateway は、メソッドリクエスト、統合リクエスト、統合レスポンス、メソッドレスポンスから構成される。

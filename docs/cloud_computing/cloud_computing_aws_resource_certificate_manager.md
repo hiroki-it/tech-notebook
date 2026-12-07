@@ -23,6 +23,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Certificate Manager")
+    n2("AWS ALB")
+
+    n1 -->|TLS 終端に使う証明書を提供する| n2
+```
+
 ### 認証局
 
 #### ▼ AWS 認証局とは

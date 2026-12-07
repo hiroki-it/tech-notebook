@@ -25,6 +25,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS CloudFormation")
+    n2("Amazon EC2")
+
+    n1 -->|テンプレートに従って作成する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

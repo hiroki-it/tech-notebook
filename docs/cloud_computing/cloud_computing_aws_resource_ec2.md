@@ -31,6 +31,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon EC2")
+    n2("Amazon EBS")
+
+    n1 -->|起動時にルートボリュームとしてアタッチする| n2
+```
+
 ### Amazon EC2 のライフサイクルフェーズ
 
 ![aws_ec2_lifecycle_phase](https://raw.githubusercontent.com/hiroki-it/tech-notebook-images/master/images/cloud_computing/aws_ec2_lifecycle_phase.png)

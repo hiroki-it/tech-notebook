@@ -70,6 +70,15 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon CloudFront")
+    n2("AWS WAF")
+
+    n1 -->|HTTP リクエストの検査を求める| n2
+    n2 -->|許可またはブロックを判定する| n1
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

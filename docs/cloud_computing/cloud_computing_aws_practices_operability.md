@@ -25,6 +25,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon ECS")
+    n2("Amazon CloudWatch")
+
+    n1 -->|コンテナログを送信し、メトリクスフィルターとアラームで監視する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

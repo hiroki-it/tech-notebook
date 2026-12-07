@@ -25,6 +25,14 @@ Fluent Bit や Fluentd を使用し、Amazon ECS のコンテナログを AWS �
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon ECS")
+    n2("Amazon CloudWatch")
+
+    n1 -->|FireLens でコンテナログを転送する| n2
+```
+
 ### アーキテクチャ
 
 ![fluent-bit_aws-firelens](https://raw.githubusercontent.com/hiroki-it/tech-notebook-images/master/images/cloud_computing/fluent-bit_aws-firelens.png)

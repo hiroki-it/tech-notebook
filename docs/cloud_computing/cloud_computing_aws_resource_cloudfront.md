@@ -35,6 +35,14 @@ VPC の外側 (パブリックネットワーク) に配置されている。
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon CloudFront")
+    n2("Amazon S3")
+
+    n1 -->|キャッシュミス時にオブジェクトを取得する| n2
+```
+
 ### Point Of Presence
 
 Amazon CloudFront は世界中に配置される『Point Of Presence (エッジロケーション+中間層キャッシュ) 』にデプロイされる。

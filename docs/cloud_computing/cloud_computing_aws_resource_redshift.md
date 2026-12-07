@@ -28,6 +28,14 @@ DB よりも柔軟性の高い保管形式で、データレイク (例：Amazon
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon S3")
+    n2("Amazon Redshift")
+
+    n1 -->|COPY コマンドでデータを並列ロードする| n2
+```
+
 ### 並列処理による高速化
 
 Apache Spark を使用して、大きなサイズのデータを高速に並列処理できる。

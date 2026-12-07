@@ -23,6 +23,16 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Lambda")
+    n2("Amazon S3")
+    n3("AWS KMS")
+
+    n1 -->|PutObject でデータを保存する| n2
+    n2 -->|保存時の暗号化にキーを使用する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

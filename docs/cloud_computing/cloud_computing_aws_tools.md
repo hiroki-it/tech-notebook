@@ -27,6 +27,16 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Lambda")
+    n2("Amazon ECS")
+    n3("Amazon S3")
+
+    n1 -->|負荷テスト用の Fargate タスクを起動する| n2
+    n2 -->|負荷テスト結果をバケットに保存する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

@@ -31,6 +31,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Direct Connect")
+    n2("Amazon VPC")
+
+    n1 -->|プライベート仮想インターフェースと仮想プライベートゲートウェイを経由して転送する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

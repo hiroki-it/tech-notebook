@@ -43,6 +43,16 @@ CodeCommit は、他のコード管理サービスで代用できる。
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS CodePipeline")
+    n2("AWS CodeBuild")
+    n3("Amazon S3")
+
+    n1 -->|ビルドを開始する| n2
+    n2 -->|ビルド成果物を保存する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

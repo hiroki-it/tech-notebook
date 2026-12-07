@@ -29,6 +29,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon EC2")
+    n2("Amazon EFS")
+
+    n1 -->|NFS でマウントしてファイルを読み書きする| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

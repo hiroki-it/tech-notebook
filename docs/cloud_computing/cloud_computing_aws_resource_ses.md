@@ -27,6 +27,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon SES")
+    n2("Amazon SNS")
+
+    n1 -->|バウンスや配信結果のイベントを発行する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

@@ -25,6 +25,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon ECS")
+    n2("Amazon ECR")
+
+    n1 -->|コンテナイメージを取得する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

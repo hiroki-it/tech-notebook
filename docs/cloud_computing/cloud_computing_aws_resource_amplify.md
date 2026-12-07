@@ -25,6 +25,16 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Amplify")
+    n2("AWS AppSync")
+    n3("Amazon DynamoDB")
+
+    n1 -->|ビルドしたフロントエンドから API を呼び出す| n2
+    n2 -->|データを読み書きする| n3
+```
+
 ### アーキテクチャ
 
 #### ▼ フロントエンド

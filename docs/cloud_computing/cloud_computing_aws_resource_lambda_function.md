@@ -26,6 +26,16 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon API Gateway")
+    n2("AWS Lambda")
+    n3("Amazon CloudWatch")
+
+    n1 -->|リクエストをイベントとして渡して呼び出す| n2
+    n2 -->|ハンドラの実行ログを出力する| n3
+```
+
 ### Lambda によるハンドラの呼び出し
 
 #### ▼ 非同期ハンドラ関数 (Async handlers)

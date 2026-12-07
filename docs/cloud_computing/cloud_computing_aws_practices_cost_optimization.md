@@ -63,6 +63,16 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Billing and Cost Management")
+    n2("Amazon S3")
+    n3("Amazon Athena")
+
+    n1 -->|AWS Cost and Usage Report をバケットへ出力する| n2
+    n3 -->|バケット内の使用量とコストのデータをクエリする| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

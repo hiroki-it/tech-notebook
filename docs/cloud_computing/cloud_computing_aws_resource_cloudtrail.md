@@ -27,6 +27,14 @@ Amazon CloudWatch と連携もできる。
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS CloudTrail")
+    n2("Amazon S3")
+
+    n1 -->|証跡のログファイルをバケットに配信する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

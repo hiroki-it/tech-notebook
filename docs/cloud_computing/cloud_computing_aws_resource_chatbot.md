@@ -25,6 +25,16 @@ SNS を経由して、Amazon CloudWatch からの通知をチャットアプリ�
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon CloudWatch")
+    n2("Amazon SNS")
+    n3("AWS Chatbot")
+
+    n1 -->|状態変更を発行する| n2
+    n2 -->|通知を配信する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

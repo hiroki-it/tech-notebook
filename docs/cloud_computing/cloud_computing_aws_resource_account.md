@@ -25,6 +25,14 @@ AWS リソースの所有と利用料金の請求を管理し、リソースへ�
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Organizations")
+    n2("AWS CloudTrail")
+
+    n1 -->|組織のメンバーアカウントの API 操作を組織の証跡に記録する| n2
+```
+
 ### アカウント・リージョン・AZ
 
 #### ▼ AWS アカウント

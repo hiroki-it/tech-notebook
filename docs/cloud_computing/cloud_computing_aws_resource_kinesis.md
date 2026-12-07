@@ -25,6 +25,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon Kinesis")
+    n2("AWS Lambda")
+
+    n1 -->|イベントソースマッピング経由でレコードをバッチ配信する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

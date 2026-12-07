@@ -36,6 +36,14 @@ Redis をキャッシュエンジンとして使用し、インメモリデー�
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon ECS")
+    n2("Amazon ElastiCache")
+
+    n1 -->|キャッシュを読み書きする| n2
+```
+
 ### クラスター
 
 #### ▼ Redis クラスターとは

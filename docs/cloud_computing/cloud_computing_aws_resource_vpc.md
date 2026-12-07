@@ -34,6 +34,16 @@ EKS の場合、Amazon VPC (`L3`) 上に Amazon VPC CNI を配置することに
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon EC2")
+    n2("Amazon VPC")
+    n3("Amazon S3")
+
+    n1 -->|サブネットのルートテーブルに従い S3 宛ての通信を送る| n2
+    n2 -->|ゲートウェイ型 VPC エンドポイントを経由してバケットに接続する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

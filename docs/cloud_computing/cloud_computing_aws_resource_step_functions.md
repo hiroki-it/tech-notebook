@@ -23,6 +23,15 @@ AWS サービスを組み合わせて、ワークフローエンジンを作成�
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Step Functions")
+    n2("AWS Lambda")
+
+    n1 -->|Task ステートから呼び出す| n2
+    n2 -->|処理結果を返す| n1
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

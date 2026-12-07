@@ -29,6 +29,16 @@ Kubernetes のシークレットの概念が取り入れられている。
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Lambda")
+    n2("AWS Secrets Manager")
+    n3("AWS KMS")
+
+    n1 -->|GetSecretValue を呼び出す| n2
+    n2 -->|復号を要求する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

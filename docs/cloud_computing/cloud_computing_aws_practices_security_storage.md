@@ -25,6 +25,15 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon S3")
+    n2("AWS KMS")
+
+    n1 -->|暗号化用のデータキーを要求する| n2
+    n2 -->|暗号化に使うデータキーを返す| n1
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

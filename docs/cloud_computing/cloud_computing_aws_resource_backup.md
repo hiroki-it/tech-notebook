@@ -23,6 +23,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Backup")
+    n2("Amazon EBS")
+
+    n1 -->|バックアッププランに従ってボリュームのスナップショットを取得し、復旧ポイントをボールトに格納する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

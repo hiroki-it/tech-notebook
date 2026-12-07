@@ -25,6 +25,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon EC2")
+    n2("Amazon CloudWatch")
+
+    n1 -->|CPU 使用率をメトリクスとして送信し、アラームでしきい値を監視する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築 (SES 監視用アラーム)

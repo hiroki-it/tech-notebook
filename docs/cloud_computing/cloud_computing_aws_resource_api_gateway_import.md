@@ -28,6 +28,16 @@ Amazon API Gateway のインポートに当たり、OpenAPI の `yaml` ファイ
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon API Gateway")
+    n2("AWS ALB")
+    n3("Amazon ECS")
+
+    n1 -->|ALB のリスナーへ転送する| n2
+    n2 -->|リクエストを転送する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

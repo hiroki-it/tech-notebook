@@ -24,6 +24,16 @@ AWS が提供するマネージドな RDB であり、DB エンジンとして A
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon EC2")
+    n2("Amazon RDS")
+    n3("Amazon CloudWatch")
+
+    n1 -->|SQL クエリを送信する| n2
+    n2 -->|パフォーマンスメトリクスを送信する| n3
+```
+
 ### OS の隠蔽
 
 Amazon RDS は、EC2 内に DBMS が稼働したものであるが、このほとんどが隠蔽されている。

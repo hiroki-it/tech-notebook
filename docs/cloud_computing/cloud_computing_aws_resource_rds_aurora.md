@@ -26,6 +26,15 @@ Amazon RDS をよりマネージドにした AWS リソースである。
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon ECS")
+    n2("Amazon Aurora")
+
+    n1 -->|クラスターエンドポイントに接続して読み書きする| n2
+    n1 -->|リーダーエンドポイントに接続して読み取る| n2
+```
+
 ### DB クラスター
 
 DB エンジンに Amazon Aurora を選択した場合にのみ使用できる。

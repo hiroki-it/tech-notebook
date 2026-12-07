@@ -31,6 +31,16 @@ AWS ALB を使用して、起動テンプレートを基にした Amazon EC2 の
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon CloudWatch")
+    n2("Amazon EC2 Auto Scaling")
+    n3("Amazon EC2")
+
+    n1 -->|しきい値に応じてスケーリングを開始する| n2
+    n2 -->|インスタンスを起動または終了する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

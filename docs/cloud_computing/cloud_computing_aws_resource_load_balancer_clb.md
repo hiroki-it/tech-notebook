@@ -24,6 +24,14 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS CLB")
+    n2("Amazon EC2")
+
+    n1 -->|ヘルスチェックを行い正常な宛先へ接続を振り分ける| n2
+```
+
 ALB、NLB、ではもともと実装されていたキューを廃止した経緯がある。
 
 > - [Elastic Load Balancing 容量のトラブルシューティング \| AWS re:Post](https://repost.aws/ja/knowledge-center/elb-capacity-troubleshooting)

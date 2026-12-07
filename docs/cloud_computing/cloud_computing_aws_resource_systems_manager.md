@@ -25,6 +25,16 @@ AWS やオンプレミスのサーバーを管理し、設定情報の保管、�
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("AWS Systems Manager")
+    n2("Amazon EC2")
+    n3("Amazon S3")
+
+    n1 -->|Run Command で実行する手順を定義する| n2
+    n2 -->|コマンドの出力を保存する| n3
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築

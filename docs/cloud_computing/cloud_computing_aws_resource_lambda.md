@@ -28,6 +28,16 @@ tags:
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon S3")
+    n2("AWS Lambda")
+    n3("Amazon CloudWatch")
+
+    n1 -->|オブジェクト作成イベントで呼び出す| n2
+    n2 -->|実行ログを出力する| n3
+```
+
 ### AWS Lambda と関数の関係性
 
 AWS Lambda サービスは、Init フェーズ、Invoke フェーズ、Shutdown フェーズのそれぞれで、API を経由してランタイムと拡張機能にイベントを送信し、関数の実行環境を制御する。

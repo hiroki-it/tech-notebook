@@ -23,6 +23,14 @@ Gmail、サンダーバード、Yahoo メールなどと同類のメール管理
 
 ## 02. 仕組み
 
+```mermaid
+flowchart LR
+    n1("Amazon WorkMail")
+    n2("AWS Directory Service")
+
+    n1 -->|メールユーザーの情報をディレクトリから参照する| n2
+```
+
 ## 03. セットアップ
 
 ### Terraformによる構築
