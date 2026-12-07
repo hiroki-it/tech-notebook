@@ -20749,6 +20749,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="02. 仕組み">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#aws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AWS サービスの連携例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -21360,7 +21377,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#aws" class="md-nav__link">
+  <a href="#aws_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ AWS 以外のサーバーの場合
@@ -36574,6 +36591,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="02. 仕組み">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#aws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AWS サービスの連携例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -37185,7 +37219,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#aws" class="md-nav__link">
+  <a href="#aws_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ AWS 以外のサーバーの場合
@@ -37439,7 +37473,7 @@
     <span class="md-icon" title="最終更新日">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月7日 13:53:47 JST">2026-12-07</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月7日 14:02:45 JST">2026-12-07</span>
   </span>
 
     
@@ -37477,6 +37511,9 @@
 </blockquote>
 <p><br></p>
 <h2 id="02">02. 仕組み<a class="headerlink" href="#02" title="Permanent link">&para;</a></h2>
+<h3 id="aws">AWS サービスの連携例<a class="headerlink" href="#aws" title="Permanent link">&para;</a></h3>
+<p>Amazon EC2のCPU使用率は、Amazon CloudWatchのメトリクスとして確認できる。</p>
+<p>アラームを設定すると、しきい値の超過を検知できる。</p>
 <pre class="mermaid"><code>flowchart LR
     n1("Amazon EC2")
     n2("Amazon CloudWatch")
@@ -38144,7 +38181,7 @@ $<span class="w"> </span>yum<span class="w"> </span>install<span class="w"> </sp
 <li><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/create-iam-roles-for-cloudwatch-agent.html">https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/create-iam-roles-for-cloudwatch-agent.html</a></li>
 </ul>
 </blockquote>
-<h4 id="aws">▼ AWS 以外のサーバーの場合<a class="headerlink" href="#aws" title="Permanent link">&para;</a></h4>
+<h4 id="aws_1">▼ AWS 以外のサーバーの場合<a class="headerlink" href="#aws_1" title="Permanent link">&para;</a></h4>
 <p>AWS 以外 (オンプレミス、他のクラウドプロバイダー) のサーバーで cloudwatch エージェントを稼働させる場合、CloudWatchAgentServerPolicy が付与された AWS IAM ロールを cloudwatch エージェント用の AWS IAM ユーザーに紐付ける必要がある。</p>
 <blockquote>
 <ul>

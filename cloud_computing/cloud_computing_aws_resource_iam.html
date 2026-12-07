@@ -21145,6 +21145,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#aws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AWS サービスの連携例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -21374,7 +21385,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#aws" class="md-nav__link">
+  <a href="#aws_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ AWS 管理ポリシー
@@ -36321,6 +36332,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#aws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AWS サービスの連携例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -36550,7 +36572,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#aws" class="md-nav__link">
+  <a href="#aws_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ AWS 管理ポリシー
@@ -36925,7 +36947,7 @@
     <span class="md-icon" title="最終更新日">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月7日 13:53:47 JST">2026-12-07</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月7日 14:02:45 JST">2026-12-07</span>
   </span>
 
     
@@ -36958,6 +36980,9 @@
 <p>AWS リソースへのアクセスに関する認証/認可を制御する。</p>
 <p><br></p>
 <h2 id="02">02. 仕組み<a class="headerlink" href="#02" title="Permanent link">&para;</a></h2>
+<h3 id="aws">AWS サービスの連携例<a class="headerlink" href="#aws" title="Permanent link">&para;</a></h3>
+<p>AWS STSは、引き受けたIAMロールの一時認証情報を発行する。</p>
+<p>Amazon S3のオブジェクト取得に必要な権限は、IAMポリシーで定義できる。</p>
 <pre class="mermaid"><code>flowchart LR
     n1("AWS IAM")
     n2("AWS STS")
@@ -37068,7 +37093,7 @@
 <h3 id="_8">アイデンティティベースのポリシー<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
 <h4 id="_9">▼ アイデンティティベースのポリシーとは<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h4>
 <p>AWS IAM ユーザー、AWS IAM グループ、AWS IAM ロール、に紐付けるためのポリシーのこと。</p>
-<h4 id="aws">▼ AWS 管理ポリシー<a class="headerlink" href="#aws" title="Permanent link">&para;</a></h4>
+<h4 id="aws_1">▼ AWS 管理ポリシー<a class="headerlink" href="#aws_1" title="Permanent link">&para;</a></h4>
 <p>AWS が提供しているポリシーのこと。</p>
 <p>紐付け式のポリシーのため、すでに紐付けられていても、他のものにも紐付けできる。</p>
 <h4 id="_10">▼ カスタマー管理ポリシー<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h4>

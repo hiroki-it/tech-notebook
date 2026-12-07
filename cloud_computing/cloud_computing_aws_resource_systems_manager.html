@@ -21903,6 +21903,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="02. 仕組み">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#aws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AWS サービスの連携例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -22079,7 +22096,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#aws" class="md-nav__link">
+  <a href="#aws_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         AWS セッション
@@ -22090,7 +22107,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#aws_1" class="md-nav__link">
+  <a href="#aws_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         同時 AWS セッションの上限数
@@ -36061,6 +36078,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="02. 仕組み">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#aws" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AWS サービスの連携例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -36237,7 +36271,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#aws" class="md-nav__link">
+  <a href="#aws_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         AWS セッション
@@ -36248,7 +36282,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#aws_1" class="md-nav__link">
+  <a href="#aws_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         同時 AWS セッションの上限数
@@ -36413,7 +36447,7 @@
     <span class="md-icon" title="最終更新日">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月7日 13:53:47 JST">2026-12-07</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月7日 14:02:45 JST">2026-12-07</span>
   </span>
 
     
@@ -36451,6 +36485,9 @@
 </blockquote>
 <p><br></p>
 <h2 id="02">02. 仕組み<a class="headerlink" href="#02" title="Permanent link">&para;</a></h2>
+<h3 id="aws">AWS サービスの連携例<a class="headerlink" href="#aws" title="Permanent link">&para;</a></h3>
+<p>AWS Systems ManagerのRun Commandは、ドキュメントに定義したコマンドをAmazon EC2インスタンスで実行する。</p>
+<p>実行結果はAmazon S3に保存できる。</p>
 <pre class="mermaid"><code>flowchart LR
     n1("AWS Systems Manager")
     n2("Amazon EC2")
@@ -36612,7 +36649,7 @@ EC2、RDS
 </ul>
 </blockquote>
 <p><br></p>
-<h3 id="aws">AWS セッション<a class="headerlink" href="#aws" title="Permanent link">&para;</a></h3>
+<h3 id="aws_1">AWS セッション<a class="headerlink" href="#aws_1" title="Permanent link">&para;</a></h3>
 <p>TLS、Sigv4、AWS KMS を使用して暗号化された接続のこと。</p>
 <blockquote>
 <ul>
@@ -36620,7 +36657,7 @@ EC2、RDS
 </ul>
 </blockquote>
 <p><br></p>
-<h3 id="aws_1">同時 AWS セッションの上限数<a class="headerlink" href="#aws_1" title="Permanent link">&para;</a></h3>
+<h3 id="aws_2">同時 AWS セッションの上限数<a class="headerlink" href="#aws_2" title="Permanent link">&para;</a></h3>
 <p>同時 AWS セッションの上限数は 2 つまである。</p>
 <p>以下のようなエラーが出たときは、セッション途中のユーザーが他にいるか、過去のセッションを完了できていない可能性がある。</p>
 <p>AWS SSM Session Manager で既存のセッションを完了できる。</p>
