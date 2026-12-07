@@ -25,7 +25,7 @@ tags:
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 Amazon EC2のCPU使用率は、Amazon CloudWatchのメトリクスとして確認できる。
 

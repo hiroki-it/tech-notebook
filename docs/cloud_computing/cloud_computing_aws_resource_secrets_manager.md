@@ -29,7 +29,7 @@ Kubernetes のシークレットの概念が取り入れられている。
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 AWS Lambdaの関数は、GetSecretValue APIを使ってAWS Secrets Managerからシークレットを取得する。
 

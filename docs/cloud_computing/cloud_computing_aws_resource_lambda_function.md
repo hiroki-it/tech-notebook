@@ -26,7 +26,7 @@ tags:
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 Amazon API Gatewayは、受信したリクエストをイベントとしてAWS Lambdaの関数に渡す。
 

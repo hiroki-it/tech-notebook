@@ -23,7 +23,7 @@ Gmail、サンダーバード、Yahoo メールなどと同類のメール管理
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 Amazon WorkMailは、メールユーザーの情報をAWS Directory Serviceのディレクトリから参照する。
 

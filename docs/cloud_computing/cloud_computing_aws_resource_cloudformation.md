@@ -25,7 +25,7 @@ tags:
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 AWS CloudFormationは、テンプレートの定義に従ってAmazon EC2インスタンスを作成する。
 

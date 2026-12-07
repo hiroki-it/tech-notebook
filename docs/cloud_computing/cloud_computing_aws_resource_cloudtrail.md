@@ -27,7 +27,7 @@ Amazon CloudWatch と連携もできる。
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 AWS CloudTrailの証跡は、記録したイベントをログファイルとしてAmazon S3のバケットに配信する。
 

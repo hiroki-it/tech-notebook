@@ -28,7 +28,7 @@ Amazon API Gateway のインポートに当たり、OpenAPI の `yaml` ファイ
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 OpenAPIの定義に従ってAmazon API GatewayのVPCリンク統合を設定する。
 

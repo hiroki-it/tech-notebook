@@ -31,7 +31,7 @@ AWS ALB を使用して、起動テンプレートを基にした Amazon EC2 の
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 Amazon CloudWatchのアラームをきっかけに、Amazon EC2 Auto Scalingがインスタンスを起動または終了する。
 

@@ -31,7 +31,7 @@ tags:
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 Amazon API Gatewayがリクエストに応じてAWS Lambdaの関数を呼び出す。
 

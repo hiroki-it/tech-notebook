@@ -23,7 +23,7 @@ tags:
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 AWS Certificate Managerで発行した証明書をAWS ALBのHTTPSリスナーに設定すると、AWS ALBでTLSを終端できる。
 

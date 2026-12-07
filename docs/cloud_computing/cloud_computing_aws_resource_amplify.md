@@ -25,7 +25,7 @@ tags:
 
 ## 02. 仕組み
 
-### AWS サービスの連携例
+### AWS リソースの連携例
 
 AWS AmplifyでホストするフロントエンドからAWS AppSyncのGraphQL APIを呼び出す。
 
