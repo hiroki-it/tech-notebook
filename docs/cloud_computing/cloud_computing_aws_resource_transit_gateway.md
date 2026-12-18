@@ -44,34 +44,44 @@ AWS 間の通信の場合、アプリケーションデータを自動的に暗�
 
 AWS Transit Gateway は、VPC アタッチメントで各 Amazon VPC のサブネットを指定し、4 つの VPC を接続する。
 
+各 VPC では、異なる AZ にある 2 つのサブネットを 1 つの VPC アタッチメントで指定する。
+
 ```mermaid
 flowchart LR
-    subgraph vpc1["Amazon VPC A"]
-        subgraph subnet1["サブネット"]
+    subgraph vpc1["Amazon VPC x"]
+        subgraph subnet1a["サブネット (a)"]
             n1("Amazon EC2")
         end
+        subnet1b["サブネット (c)"]
     end
-    subgraph vpc2["Amazon VPC B"]
-        subgraph subnet2["サブネット"]
+    subgraph vpc2["Amazon VPC y"]
+        subgraph subnet2a["サブネット (a)"]
             n3("Amazon EC2")
         end
+        subnet2b["サブネット (c)"]
     end
     n2("AWS Transit Gateway")
-    subgraph vpc3["Amazon VPC C"]
-        subgraph subnet3["サブネット"]
+    subgraph vpc3["Amazon VPC z"]
+        subgraph subnet3a["サブネット (a)"]
             n4("Amazon EC2")
         end
+        subnet3b["サブネット (c)"]
     end
-    subgraph vpc4["Amazon VPC D"]
-        subgraph subnet4["サブネット"]
+    subgraph vpc4["Amazon VPC w"]
+        subgraph subnet4a["サブネット (a)"]
             n5("Amazon EC2")
         end
+        subnet4b["サブネット (c)"]
     end
 
-    subnet1 <-->|VPC アタッチメントで接続する| n2
-    subnet2 <-->|VPC アタッチメントで接続する| n2
-    n2 <-->|VPC アタッチメントで接続する| subnet3
-    n2 <-->|VPC アタッチメントで接続する| subnet4
+    subnet1a <-->|アタッチメントで接続する| n2
+    subnet1b <-->|アタッチメントで接続する| n2
+    subnet2a <-->|アタッチメントで接続する| n2
+    subnet2b <-->|アタッチメントで接続する| n2
+    n2 <-->|アタッチメントで接続する| subnet3a
+    n2 <-->|アタッチメントで接続する| subnet3b
+    n2 <-->|アタッチメントで接続する| subnet4a
+    n2 <-->|アタッチメントで接続する| subnet4b
 ```
 
 <br>
