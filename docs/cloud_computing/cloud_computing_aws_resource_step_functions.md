@@ -32,8 +32,7 @@ flowchart LR
     n1("AWS Step Functions")
     n2("AWS Lambda")
 
-    n1 -->|Task ステートから呼び出す| n2
-    n2 -->|処理結果を返す| n1
+    n1 <-->|Task ステートから呼び出す| n2
 ```
 
 ## 03. セットアップ

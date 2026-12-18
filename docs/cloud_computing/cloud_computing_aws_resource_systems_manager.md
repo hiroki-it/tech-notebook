@@ -37,8 +37,8 @@ flowchart LR
     n2("Amazon EC2")
     n3("Amazon S3")
 
-    n1 -->|Run Command で実行する手順を定義する| n2
-    n2 -->|コマンドの出力を保存する| n3
+    n1 <-->|Run Command で実行する手順を定義する| n2
+    n2 <-->|コマンドの出力を保存する| n3
 ```
 
 ## 03. セットアップ

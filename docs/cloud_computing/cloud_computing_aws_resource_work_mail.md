@@ -32,7 +32,7 @@ flowchart LR
     n1("Amazon WorkMail")
     n2("AWS Directory Service")
 
-    n1 -->|メールユーザーの情報をディレクトリから参照する| n2
+    n1 <-->|メールユーザーの情報をディレクトリから参照する| n2
 ```
 
 ## 03. セットアップ

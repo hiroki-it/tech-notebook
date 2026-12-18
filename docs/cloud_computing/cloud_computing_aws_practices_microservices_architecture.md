@@ -35,7 +35,7 @@ flowchart LR
     n1("AWS ALB")
     n2("Amazon ECS")
 
-    n1 -->|HTTP リクエストを転送する| n2
+    n1 <-->|HTTP リクエストを転送する| n2
 ```
 
 ## 03. セットアップ

@@ -40,8 +40,8 @@ flowchart LR
     n2("AWS Lambda")
     n3("Amazon CloudWatch")
 
-    n1 -->|オブジェクト作成イベントで呼び出す| n2
-    n2 -->|実行ログを出力する| n3
+    n1 <-->|オブジェクト作成イベントで呼び出す| n2
+    n2 <-->|実行ログを出力する| n3
 ```
 
 ### AWS Lambda と関数の関係性

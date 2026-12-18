@@ -38,7 +38,7 @@ flowchart LR
     n1("Amazon EC2")
     n2("Amazon EFS")
 
-    n1 -->|NFS でマウントしてファイルを読み書きする| n2
+    n1 <-->|NFS でマウントしてファイルを読み書きする| n2
 ```
 
 ## 03. セットアップ

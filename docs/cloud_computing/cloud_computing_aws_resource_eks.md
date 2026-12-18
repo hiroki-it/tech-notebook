@@ -41,8 +41,8 @@ flowchart LR
         end
     end
 
-    alb -->|リクエストを転送する| pod
-    control -->|ワーカーノードへの配置を決める| pod
+    alb <-->|リクエストを転送する| pod
+    control <-->|ワーカーノードへの配置を決める| pod
 ```
 
 ### コントロールプレーン

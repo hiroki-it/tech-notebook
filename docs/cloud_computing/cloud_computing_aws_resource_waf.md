@@ -81,8 +81,7 @@ flowchart LR
     n1("Amazon CloudFront")
     n2("AWS WAF")
 
-    n1 -->|HTTP リクエストの検査を求める| n2
-    n2 -->|許可またはブロックを判定する| n1
+    n1 <-->|HTTP リクエストの検査を求める| n2
 ```
 
 ## 03. セットアップ

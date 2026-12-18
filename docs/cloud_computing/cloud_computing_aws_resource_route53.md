@@ -38,7 +38,7 @@ flowchart LR
     n1("Amazon Route 53")
     n2("AWS ALB")
 
-    n1 -->|エイリアスレコードで名前解決先に指定する| n2
+    n1 <-->|エイリアスレコードで名前解決先に指定する| n2
 ```
 
 ![route53_name-resolution](https://raw.githubusercontent.com/hiroki-it/tech-notebook-images/master/images/cloud_computing/route53_name-resolution.png)

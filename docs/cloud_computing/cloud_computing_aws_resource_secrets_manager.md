@@ -41,8 +41,8 @@ flowchart LR
     n2("AWS Secrets Manager")
     n3("AWS KMS")
 
-    n1 -->|GetSecretValue を呼び出す| n2
-    n2 -->|復号を要求する| n3
+    n1 <-->|GetSecretValue を呼び出す| n2
+    n2 <-->|復号を要求する| n3
 ```
 
 ## 03. セットアップ

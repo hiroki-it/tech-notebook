@@ -66,7 +66,7 @@ flowchart LR
     n1("Amazon EventBridge")
     n2("AWS Lambda")
 
-    n1 -->|イベントパターンに一致したイベントで起動する| n2
+    n1 <-->|イベントパターンに一致したイベントで起動する| n2
 ```
 
 ## 03. セットアップ

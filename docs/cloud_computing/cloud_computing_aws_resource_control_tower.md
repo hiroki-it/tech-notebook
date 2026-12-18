@@ -37,7 +37,7 @@ flowchart LR
     n1("AWS Control Tower")
     n2("AWS Organizations")
 
-    n1 -->|CreateAccount API でメンバーアカウントを作成する| n2
+    n1 <-->|CreateAccount API でメンバーアカウントを作成する| n2
 ```
 
 ### AWS Organizations

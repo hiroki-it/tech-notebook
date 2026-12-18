@@ -44,7 +44,7 @@ flowchart LR
     n1("Amazon CloudFront")
     n2("Amazon S3")
 
-    n1 -->|キャッシュミス時にオブジェクトを取得する| n2
+    n1 <-->|キャッシュミス時にオブジェクトを取得する| n2
 ```
 
 ### Point Of Presence

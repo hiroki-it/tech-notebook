@@ -47,8 +47,8 @@ flowchart LR
     n2("AWS Internet Gateway")
     n3("Amazon S3")
 
-    n1 -->|通信を転送する| n2
-    n2 -->|パブリックエンドポイントに接続する| n3
+    n1 <-->|通信を転送する| n2
+    n2 <-->|パブリックエンドポイントに接続する| n3
 ```
 
 ### DNAT 処理

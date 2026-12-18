@@ -34,7 +34,7 @@ flowchart LR
     n1("Amazon ECS")
     n2("Amazon CloudWatch")
 
-    n1 -->|FireLens でコンテナログを転送する| n2
+    n1 <-->|FireLens でコンテナログを転送する| n2
 ```
 
 ### アーキテクチャ

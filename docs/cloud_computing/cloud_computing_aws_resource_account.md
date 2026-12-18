@@ -34,7 +34,7 @@ flowchart LR
     n1("AWS Organizations")
     n2("AWS CloudTrail")
 
-    n1 -->|組織のメンバーアカウントの API 操作を組織の証跡に記録する| n2
+    n1 <-->|組織のメンバーアカウントの API 操作を組織の証跡に記録する| n2
 ```
 
 ### アカウント・リージョン・AZ

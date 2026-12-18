@@ -45,7 +45,7 @@ flowchart LR
     n1("Amazon ECS")
     n2("Amazon ElastiCache")
 
-    n1 -->|キャッシュを読み書きする| n2
+    n1 <-->|キャッシュを読み書きする| n2
 ```
 
 ### クラスター

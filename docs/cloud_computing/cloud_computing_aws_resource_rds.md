@@ -36,8 +36,8 @@ flowchart LR
     n2("Amazon RDS")
     n3("Amazon CloudWatch")
 
-    n1 -->|SQL クエリを送信する| n2
-    n2 -->|パフォーマンスメトリクスを送信する| n3
+    n1 <-->|SQL クエリを送信する| n2
+    n2 <-->|パフォーマンスメトリクスを送信する| n3
 ```
 
 ### OS の隠蔽

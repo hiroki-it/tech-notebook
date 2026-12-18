@@ -37,7 +37,7 @@ flowchart LR
     n1("Amazon S3")
     n2("Amazon Redshift")
 
-    n1 -->|COPY コマンドでデータを並列ロードする| n2
+    n1 <-->|COPY コマンドでデータを並列ロードする| n2
 ```
 
 ### 並列処理による高速化

@@ -34,7 +34,7 @@ flowchart LR
     n1("AWS Global Accelerator")
     n2("AWS ALB")
 
-    n1 -->|エッジで受け付けた接続を AWS ネットワーク経由で転送する| n2
+    n1 <-->|エッジで受け付けた接続を AWS ネットワーク経由で転送する| n2
 ```
 
 ### レスポンスを高速化する仕組み

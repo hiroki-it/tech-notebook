@@ -32,7 +32,7 @@ flowchart LR
     n1("AWS Certificate Manager")
     n2("AWS ALB")
 
-    n1 -->|TLS 終端に使う証明書を提供する| n2
+    n1 <-->|TLS 終端に使う証明書を提供する| n2
 ```
 
 ### 認証局
