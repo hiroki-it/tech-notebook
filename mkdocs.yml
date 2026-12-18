@@ -686,6 +686,7 @@ nav:
               - CloudWatch: cloud_computing/cloud_computing_aws_resource_cloudwatch.md
               - Code兄弟: cloud_computing/cloud_computing_aws_resource_code.md
               - Control Tower: cloud_computing/cloud_computing_aws_resource_control_tower.md
+              - Customer Gateway: cloud_computing/cloud_computing_aws_resource_customer_gateway.md
               - DirectConnect: cloud_computing/cloud_computing_aws_resource_direct_connect.md
               - EC2: cloud_computing/cloud_computing_aws_resource_ec2.md
               - ECR: cloud_computing/cloud_computing_aws_resource_ecr.md
@@ -721,7 +722,15 @@ nav:
               - Step Functions: cloud_computing/cloud_computing_aws_resource_step_functions.md
               - STS: cloud_computing/cloud_computing_aws_resource_sts.md
               - Systems Manager: cloud_computing/cloud_computing_aws_resource_systems_manager.md
-              - VPC: cloud_computing/cloud_computing_aws_resource_vpc.md
+              - ■ VPC:
+                  - VPC: cloud_computing/cloud_computing_aws_resource_vpc.md
+                  - VPC エンドポイント: cloud_computing/cloud_computing_aws_resource_vpc_endpoint.md
+                  - セキュリティグループ: cloud_computing/cloud_computing_aws_resource_vpc_security_group.md
+                  - Internet Gateway: cloud_computing/cloud_computing_aws_resource_vpc_internet_gateway.md
+                  - NAT Gateway: cloud_computing/cloud_computing_aws_resource_vpc_nat_gateway.md
+                  - Transit Gateway: cloud_computing/cloud_computing_aws_resource_transit_gateway.md
+                  - Virtual Private Gateway: cloud_computing/cloud_computing_aws_resource_vpc_virtual_private_gateway.md
+              - VPC Lattice: cloud_computing/cloud_computing_aws_resource_vpc_lattice.md
               - WAF: cloud_computing/cloud_computing_aws_resource_waf.md
               - WorkMail: cloud_computing/cloud_computing_aws_resource_work_mail.md
               - X-Ray: cloud_computing/cloud_computing_aws_resource_xray.md

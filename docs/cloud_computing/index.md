@@ -97,6 +97,10 @@ tags:
 
       マルチアカウント環境のガバナンス
 
+    - **[Customer Gateway](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_customer_gateway.html)**
+
+      VPN 接続先の機器情報
+
     - **[Direct Connect](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_direct_connect.html)**
 
       AWS とオンプレミスを接続する専用線
@@ -145,6 +149,10 @@ tags:
 
       ユーザー、グループ、ロールによる認証と認可
 
+    - **[Internet Gateway](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_vpc_internet_gateway.html)**
+
+      VPC とインターネットの接続
+
     - **[Kinesis](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_kinesis.html)**
 
       ストリーミングデータの収集と処理
@@ -176,6 +184,10 @@ tags:
     - **[CLB (Load Balancer)](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_load_balancer_clb.html)**
 
       旧世代の L4/L7 ロードバランサー
+
+    - **[NAT Gateway](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_vpc_nat_gateway.html)**
+
+      VPC の IP アドレス変換
 
     - **[Redshift](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_redshift.html)**
 
@@ -225,9 +237,29 @@ tags:
 
       パラメーターストアやリモート接続などの運用管理
 
+    - **[Transit Gateway](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_transit_gateway.html)**
+
+      VPC 間やオンプレミスとの接続
+
     - **[VPC](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_vpc.html)**
 
       IP アドレス、サブネット、ネットワーク ACL
+
+    - **[VPC エンドポイント](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_vpc_endpoint.html)**
+
+      VPC から AWS サービスなどへの接続
+
+    - **[VPC Lattice](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_vpc_lattice.html)**
+
+      アプリケーション間の接続
+
+    - **[セキュリティグループ](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_vpc_security_group.html)**
+
+      リソースの通信制御
+
+    - **[Virtual Private Gateway](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_vpc_virtual_private_gateway.html)**
+
+      VPN 接続のゲートウェイ
 
     - **[WAF](https://hiroki-it.github.io/tech-notebook/cloud_computing/cloud_computing_aws_resource_waf.html)**
 
