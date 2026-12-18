@@ -42,7 +42,7 @@ AWS 間の通信の場合、アプリケーションデータを自動的に暗�
 
 ### AWS リソースの連携例
 
-AWS Transit Gateway は、VPC アタッチメントで各 Amazon VPC のサブネットを指定し、3 つの VPC を接続する。
+AWS Transit Gateway は、VPC アタッチメントで各 Amazon VPC のサブネットを指定し、4 つの VPC を接続する。
 
 ```mermaid
 flowchart LR
@@ -62,10 +62,16 @@ flowchart LR
             n4("Amazon EC2")
         end
     end
+    subgraph vpc4["Amazon VPC D"]
+        subgraph subnet4["サブネット"]
+            n5("Amazon EC2")
+        end
+    end
 
     subnet1 <-->|VPC アタッチメントで接続する| n2
     subnet2 <-->|VPC アタッチメントで接続する| n2
     n2 <-->|VPC アタッチメントで接続する| subnet3
+    n2 <-->|VPC アタッチメントで接続する| subnet4
 ```
 
 <br>
