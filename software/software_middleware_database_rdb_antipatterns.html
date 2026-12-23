@@ -6687,6 +6687,84 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#11-join" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. JOIN によって読むレコード数が増える
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. JOIN によって読むレコード数が増える">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        問題
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_37" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        セミジョインとアンチジョインとは
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_38" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        実装例
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="実装例">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_39" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ▼ 問題がある実装
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_40" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ▼ 解決方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -37351,6 +37429,84 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#11-join" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. JOIN によって読むレコード数が増える
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. JOIN によって読むレコード数が増える">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        問題
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_37" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        セミジョインとアンチジョインとは
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_38" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        実装例
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="実装例">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_39" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ▼ 問題がある実装
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_40" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ▼ 解決方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -37484,7 +37640,7 @@
     <span class="md-icon" title="最終更新日">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年11月16日 19:15:19 JST">2026-11-16</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月23日 13:55:34 JST">2026-12-23</span>
   </span>
 
     
@@ -38488,6 +38644,134 @@ model EventHourlySummary {
 <span class="p">{</span>
     <span class="nx">Article</span><span class="o">::</span><span class="na">whereNotNull</span><span class="p">(</span><span class="s2">"deleted_at"</span><span class="p">)</span><span class="o">-&gt;</span><span class="na">whereDoesntHave</span><span class="p">(</span><span class="s2">"comments"</span><span class="p">)</span><span class="o">-&gt;</span><span class="na">delete</span><span class="p">();</span>
 <span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p><br></p>
+<h2 id="11-join">11. JOIN によって読むレコード数が増える<a class="headerlink" href="#11-join" title="Permanent link">&para;</a></h2>
+<h3 id="_36">問題<a class="headerlink" href="#_36" title="Permanent link">&para;</a></h3>
+<p>JOIN すると、結合する両方のテーブルのレコードを読むため、読むレコード数が増える。</p>
+<p>その結果、DB 処理に時間がかかる。</p>
+<p><br></p>
+<h3 id="_37">セミジョインとアンチジョインとは<a class="headerlink" href="#_37" title="Permanent link">&para;</a></h3>
+<p>JOIN を使わずに、相手のテーブルに一致するレコードがあるかどうかだけで絞り込む操作がある。</p>
+<p>相手のテーブルの列を結果に含めず、手前のテーブルのレコードを絞り込むだけである。</p>
+<table>
+<thead>
+<tr>
+<th>操作</th>
+<th>返すレコード</th>
+<th>SQL の書き方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>セミジョイン</td>
+<td>相手のテーブルに一致するレコードがある</td>
+<td><code>IN</code>、<code>EXISTS</code></td>
+</tr>
+<tr>
+<td>アンチジョイン</td>
+<td>相手のテーブルに一致するレコードがない</td>
+<td><code>NOT IN</code>、<code>NOT EXISTS</code>、<code>LEFT JOIN ... IS NULL</code></td>
+</tr>
+</tbody>
+</table>
+<p>JOIN を使わない書き方であっても、セミジョインやアンチジョインと呼ぶ。</p>
+<p>事前に JOIN 相当のデータを取得し、それを <code>IN</code> や <code>NOT IN</code> に渡す。</p>
+<p><br></p>
+<h3 id="_38">実装例<a class="headerlink" href="#_38" title="Permanent link">&para;</a></h3>
+<h4 id="_39">▼ 問題がある実装<a class="headerlink" href="#_39" title="Permanent link">&para;</a></h4>
+<p>『論理削除されていない記事のコメント』を取得する。</p>
+<p>リレーション経由で絞り込むと、<code>comments</code> テーブルと <code>articles</code> テーブルを JOIN する SQL が発行される。</p>
+<div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">comments</span><span class="p">.</span><span class="o">*</span>
+<span class="k">FROM</span><span class="w"> </span><span class="n">comments</span>
+<span class="k">INNER</span><span class="w"> </span><span class="k">JOIN</span><span class="w"> </span><span class="n">articles</span><span class="w"> </span><span class="k">ON</span><span class="w"> </span><span class="n">articles</span><span class="p">.</span><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">comments</span><span class="p">.</span><span class="n">article_id</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">articles</span><span class="p">.</span><span class="n">deleted_at</span><span class="w"> </span><span class="k">IS</span><span class="w"> </span><span class="k">NULL</span><span class="p">;</span>
+</code></pre></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="20:3"><input checked="checked" id="__tabbed_20_1" name="__tabbed_20" type="radio" /><input id="__tabbed_20_2" name="__tabbed_20" type="radio" /><input id="__tabbed_20_3" name="__tabbed_20" type="radio" /><div class="tabbed-labels"><label for="__tabbed_20_1">Go</label><label for="__tabbed_20_2">TypeScript</label><label for="__tabbed_20_3">PHP</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">Go の場合の実装例</span><pre><span></span><code><span class="kd">var</span><span class="w"> </span><span class="nx">comments</span><span class="w"> </span><span class="p">[]</span><span class="nx">Comment</span>
+<span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">db</span><span class="p">.</span>
+<span class="w">    </span><span class="c1">// articles テーブルと JOIN するため、読むレコード数が増える</span>
+<span class="w">    </span><span class="nx">Joins</span><span class="p">(</span><span class="s">"JOIN articles ON articles.id = comments.article_id"</span><span class="p">).</span>
+<span class="w">    </span><span class="nx">Where</span><span class="p">(</span><span class="s">"articles.deleted_at IS NULL"</span><span class="p">).</span>
+<span class="w">    </span><span class="nx">Find</span><span class="p">(</span><span class="o">&amp;</span><span class="nx">comments</span><span class="p">).</span><span class="nx">Error</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">TypeScript の場合の実装例</span><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">comments</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">prisma</span><span class="p">.</span><span class="nx">comment</span><span class="p">.</span><span class="nx">findMany</span><span class="p">({</span>
+<span class="w">  </span><span class="c1">// articles テーブルと JOIN するため、読むレコード数が増える</span>
+<span class="w">  </span><span class="nx">where</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">article</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">deletedAt</span><span class="o">:</span><span class="w"> </span><span class="kt">null</span><span class="p">}},</span>
+<span class="p">});</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">PHP の場合の実装例</span><pre><span></span><code><span class="o">&lt;?</span><span class="nx">php</span>
+
+<span class="nv">$comments</span> <span class="o">=</span> <span class="nx">Comment</span><span class="o">::</span><span class="na">query</span><span class="p">()</span>
+    <span class="c1">// articles テーブルと JOIN するため、読むレコード数が増える</span>
+    <span class="o">-&gt;</span><span class="na">whereHas</span><span class="p">(</span><span class="s2">"article"</span><span class="p">,</span> <span class="nx">fn</span> <span class="p">(</span><span class="nv">$query</span><span class="p">)</span> <span class="o">=&gt;</span> <span class="nv">$query</span><span class="o">-&gt;</span><span class="na">whereNull</span><span class="p">(</span><span class="s2">"deleted_at"</span><span class="p">))</span>
+    <span class="o">-&gt;</span><span class="na">get</span><span class="p">();</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<h4 id="_40">▼ 解決方法<a class="headerlink" href="#_40" title="Permanent link">&para;</a></h4>
+<p>事前に JOIN 相当のデータ（論理削除された記事の ID）を取得し、それを <code>NOT IN</code> に渡して <code>comments</code> テーブルを検索する。</p>
+<p>これにより、JOIN せずに <code>comments</code> テーブルだけを読める。</p>
+<p>ただし、除外する ID の件数に比例して <code>NOT IN</code> のリストが大きくなるため、除外対象が多い場合はこの方法に向かない。</p>
+<p>内部的には、アンチジョインの <code>NOT IN</code> を含む SQL が発行される。</p>
+<div class="highlight"><pre><span></span><code><span class="c1">-- 事前に JOIN 相当のデータを取得する</span>
+<span class="k">SELECT</span><span class="w"> </span><span class="n">id</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">articles</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">deleted_at</span><span class="w"> </span><span class="k">IS</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">;</span>
+
+<span class="c1">-- 取得したデータをアンチジョインの NOT IN に渡す</span>
+<span class="k">SELECT</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">comments</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">article_id</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">IN</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">);</span>
+</code></pre></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="21:3"><input checked="checked" id="__tabbed_21_1" name="__tabbed_21" type="radio" /><input id="__tabbed_21_2" name="__tabbed_21" type="radio" /><input id="__tabbed_21_3" name="__tabbed_21" type="radio" /><div class="tabbed-labels"><label for="__tabbed_21_1">Go</label><label for="__tabbed_21_2">TypeScript</label><label for="__tabbed_21_3">PHP</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">Go の場合の実装例</span><pre><span></span><code><span class="c1">// 事前に JOIN 相当のデータを取得する</span>
+<span class="kd">var</span><span class="w"> </span><span class="nx">deletedArticleIDs</span><span class="w"> </span><span class="p">[]</span><span class="kt">int</span>
+<span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">db</span><span class="p">.</span>
+<span class="w">    </span><span class="nx">Model</span><span class="p">(</span><span class="o">&amp;</span><span class="nx">Article</span><span class="p">{}).</span>
+<span class="w">    </span><span class="nx">Where</span><span class="p">(</span><span class="s">"deleted_at IS NOT NULL"</span><span class="p">).</span>
+<span class="w">    </span><span class="nx">Pluck</span><span class="p">(</span><span class="s">"id"</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="nx">deletedArticleIDs</span><span class="p">).</span><span class="nx">Error</span>
+
+<span class="c1">// 取得したデータをアンチジョインの NOT IN に渡す</span>
+<span class="kd">var</span><span class="w"> </span><span class="nx">comments</span><span class="w"> </span><span class="p">[]</span><span class="nx">Comment</span>
+<span class="nx">err</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">db</span><span class="p">.</span>
+<span class="w">    </span><span class="nx">Where</span><span class="p">(</span><span class="s">"article_id NOT IN ?"</span><span class="p">,</span><span class="w"> </span><span class="nx">deletedArticleIDs</span><span class="p">).</span>
+<span class="w">    </span><span class="nx">Find</span><span class="p">(</span><span class="o">&amp;</span><span class="nx">comments</span><span class="p">).</span><span class="nx">Error</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">TypeScript の場合の実装例</span><pre><span></span><code><span class="c1">// 事前に JOIN 相当のデータを取得する</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">deletedArticles</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">prisma</span><span class="p">.</span><span class="nx">article</span><span class="p">.</span><span class="nx">findMany</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">select</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="kt">true</span><span class="p">},</span>
+<span class="w">  </span><span class="nx">where</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">deletedAt</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">not</span><span class="o">:</span><span class="w"> </span><span class="kt">null</span><span class="p">}},</span>
+<span class="p">});</span>
+
+<span class="c1">// 取得したデータをアンチジョインの NOT IN に渡す</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">comments</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">prisma</span><span class="p">.</span><span class="nx">comment</span><span class="p">.</span><span class="nx">findMany</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">where</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">articleId</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="nx">notIn</span><span class="o">:</span><span class="w"> </span><span class="kt">deletedArticles.map</span><span class="p">((</span><span class="nx">article</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">article</span><span class="p">.</span><span class="nx">id</span><span class="p">)}},</span>
+<span class="p">});</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">PHP の場合の実装例</span><pre><span></span><code><span class="o">&lt;?</span><span class="nx">php</span>
+
+<span class="c1">// 事前に JOIN 相当のデータを取得する</span>
+<span class="nv">$deletedArticleIds</span> <span class="o">=</span> <span class="nx">Article</span><span class="o">::</span><span class="na">query</span><span class="p">()</span>
+    <span class="o">-&gt;</span><span class="na">whereNotNull</span><span class="p">(</span><span class="s2">"deleted_at"</span><span class="p">)</span>
+    <span class="o">-&gt;</span><span class="na">pluck</span><span class="p">(</span><span class="s2">"id"</span><span class="p">);</span>
+
+<span class="c1">// 取得したデータをアンチジョインの NOT IN に渡す</span>
+<span class="nv">$comments</span> <span class="o">=</span> <span class="nx">Comment</span><span class="o">::</span><span class="na">query</span><span class="p">()</span>
+    <span class="o">-&gt;</span><span class="na">whereNotIn</span><span class="p">(</span><span class="s2">"article_id"</span><span class="p">,</span> <span class="nv">$deletedArticleIds</span><span class="p">)</span>
+    <span class="o">-&gt;</span><span class="na">get</span><span class="p">();</span>
 </code></pre></div>
 </div>
 </div>
