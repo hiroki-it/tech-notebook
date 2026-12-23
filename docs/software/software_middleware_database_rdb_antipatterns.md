@@ -1154,3 +1154,144 @@ WHERE deleted_at IS NOT NULL
     ```
 
 <br>
+
+## 11. JOIN によって読むレコード数が増える
+
+### 問題
+
+JOIN すると、結合する両方のテーブルのレコードを読むため、読むレコード数が増える。
+
+その結果、DB 処理に時間がかかる。
+
+<br>
+
+### セミジョインとアンチジョインとは
+
+JOIN を使わずに、相手のテーブルに一致するレコードがあるかどうかだけで絞り込む操作がある。
+
+相手のテーブルの列を結果に含めず、手前のテーブルのレコードを絞り込むだけである。
+
+| 操作             | 返すレコード                             | SQL の書き方                                      |
+| ---------------- | ---------------------------------------- | ------------------------------------------------- |
+| セミジョイン     | 相手のテーブルに一致するレコードがある   | `IN`、`EXISTS`                                    |
+| アンチジョイン   | 相手のテーブルに一致するレコードがない   | `NOT IN`、`NOT EXISTS`、`LEFT JOIN ... IS NULL`  |
+
+JOIN を使わない書き方であっても、セミジョインやアンチジョインと呼ぶ。
+
+事前に JOIN 相当のデータを取得し、それを `IN` や `NOT IN` に渡す。
+
+<br>
+
+### 実装例
+
+#### ▼ 問題がある実装
+
+『論理削除されていない記事のコメント』を取得する。
+
+リレーション経由で絞り込むと、`comments` テーブルと `articles` テーブルを JOIN する SQL が発行される。
+
+```sql
+SELECT comments.*
+FROM comments
+INNER JOIN articles ON articles.id = comments.article_id
+WHERE articles.deleted_at IS NULL;
+```
+
+=== "Go"
+
+    ```go title="Go の場合の実装例"
+    var comments []Comment
+    err := db.
+    	// articles テーブルと JOIN するため、読むレコード数が増える
+    	Joins("JOIN articles ON articles.id = comments.article_id").
+    	Where("articles.deleted_at IS NULL").
+    	Find(&comments).Error
+    ```
+
+=== "TypeScript"
+
+    ```typescript title="TypeScript の場合の実装例"
+    const comments = await prisma.comment.findMany({
+      // articles テーブルと JOIN するため、読むレコード数が増える
+      where: {article: {deletedAt: null}},
+    });
+    ```
+
+=== "PHP"
+
+    ```injectablephp title="PHP の場合の実装例"
+    <?php
+
+    $comments = Comment::query()
+        // articles テーブルと JOIN するため、読むレコード数が増える
+        ->whereHas("article", fn ($query) => $query->whereNull("deleted_at"))
+        ->get();
+    ```
+
+#### ▼ 解決方法
+
+事前に JOIN 相当のデータ（論理削除された記事の ID）を取得し、それを `NOT IN` に渡して `comments` テーブルを検索する。
+
+これにより、JOIN せずに `comments` テーブルだけを読める。
+
+ただし、除外する ID の件数に比例して `NOT IN` のリストが大きくなるため、除外対象が多い場合はこの方法に向かない。
+
+内部的には、アンチジョインの `NOT IN` を含む SQL が発行される。
+
+```sql
+-- 事前に JOIN 相当のデータを取得する
+SELECT id FROM articles WHERE deleted_at IS NOT NULL;
+
+-- 取得したデータをアンチジョインの NOT IN に渡す
+SELECT * FROM comments WHERE article_id NOT IN (1, 2, 3);
+```
+
+=== "Go"
+
+    ```go title="Go の場合の実装例"
+    // 事前に JOIN 相当のデータを取得する
+    var deletedArticleIDs []int
+    err := db.
+    	Model(&Article{}).
+    	Where("deleted_at IS NOT NULL").
+    	Pluck("id", &deletedArticleIDs).Error
+
+    // 取得したデータをアンチジョインの NOT IN に渡す
+    var comments []Comment
+    err = db.
+    	Where("article_id NOT IN ?", deletedArticleIDs).
+    	Find(&comments).Error
+    ```
+
+=== "TypeScript"
+
+    ```typescript title="TypeScript の場合の実装例"
+    // 事前に JOIN 相当のデータを取得する
+    const deletedArticles = await prisma.article.findMany({
+      select: {id: true},
+      where: {deletedAt: {not: null}},
+    });
+
+    // 取得したデータをアンチジョインの NOT IN に渡す
+    const comments = await prisma.comment.findMany({
+      where: {articleId: {notIn: deletedArticles.map((article) => article.id)}},
+    });
+    ```
+
+=== "PHP"
+
+    ```injectablephp title="PHP の場合の実装例"
+    <?php
+
+    // 事前に JOIN 相当のデータを取得する
+    $deletedArticleIds = Article::query()
+        ->whereNotNull("deleted_at")
+        ->pluck("id");
+
+    // 取得したデータをアンチジョインの NOT IN に渡す
+    $comments = Comment::query()
+        ->whereNotIn("article_id", $deletedArticleIds)
+        ->get();
+    ```
+
+<br>
