@@ -2359,6 +2359,17 @@
   <a href="#_11" class="md-nav__link">
     <span class="md-ellipsis">
       
+        中身が同じ値を、変更として扱わせない
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         状態を初期値に戻す
       
     </span>
@@ -2368,7 +2379,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_12" class="md-nav__link">
+  <a href="#_13" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ モーダルに関する状態の初期化
@@ -2379,7 +2390,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_13" class="md-nav__link">
+  <a href="#_14" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ フォームに関する状態の初期化
@@ -2390,7 +2401,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_14" class="md-nav__link">
+  <a href="#_15" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ 編集に関する状態の初期化
@@ -2401,7 +2412,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_15" class="md-nav__link">
+  <a href="#_16" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ エラーに関する状態の初期化
@@ -36661,6 +36672,17 @@
   <a href="#_11" class="md-nav__link">
     <span class="md-ellipsis">
       
+        中身が同じ値を、変更として扱わせない
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         状態を初期値に戻す
       
     </span>
@@ -36670,7 +36692,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_12" class="md-nav__link">
+  <a href="#_13" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ モーダルに関する状態の初期化
@@ -36681,7 +36703,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_13" class="md-nav__link">
+  <a href="#_14" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ フォームに関する状態の初期化
@@ -36692,7 +36714,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_14" class="md-nav__link">
+  <a href="#_15" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ 編集に関する状態の初期化
@@ -36703,7 +36725,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_15" class="md-nav__link">
+  <a href="#_16" class="md-nav__link">
     <span class="md-ellipsis">
       
         ▼ エラーに関する状態の初期化
@@ -36848,7 +36870,7 @@
     <span class="md-icon" title="最終更新日">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月3日 15:37:12 JST">2026-12-03</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="2026年12月25日 23:00:07 JST">2026-12-25</span>
   </span>
 
     
@@ -36879,6 +36901,8 @@
 <p><br></p>
 <h2 id="01">01. 状態管理とは<a class="headerlink" href="#01" title="Permanent link">&para;</a></h2>
 <p>UI レンダリングに必要なデータを保持し、ユーザー操作や通信処理結果に応じて動的に変更すること。</p>
+<p>画面の表示は、保持しているデータ（状態）に依存する。</p>
+<p>そのため、状態が変わると、それに依存する表示や処理もやり直される。</p>
 <p>ユーザーの入力や操作の途中で、入力値や検証結果に応じて画面を更新する必要がある場合は、状態管理が必要である。</p>
 <p>例えば、入力値に応じてエラーメッセージを表示するフォーム、ボタンの操作に応じて開閉するモーダル、現在のページに応じて表示内容を切り替えるページネーション、検索条件に応じて表示内容を絞り込むフィルターがある。</p>
 <pre class="mermaid"><code>sequenceDiagram
@@ -36888,7 +36912,7 @@
     alt 入力途中で画面更新が必要
         User-&gt;&gt;App: 入力・操作
         App-&gt;&gt;App: 状態管理でデータを更新
-        App--&gt;&gt;User: 状態に応じて画面を更新
+        App--&gt;&gt;User: 状態に依存する画面を更新
     else 送信時の検証で足りる
         User-&gt;&gt;Browser: 入力してフォームを送信
         Browser-&gt;&gt;Browser: HTML 標準機能で検証
@@ -37248,8 +37272,24 @@
 <span class="kd">const</span><span class="w"> </span><span class="nx">fullName</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="sb">`</span><span class="si">${</span><span class="nx">lastName</span><span class="si">}</span><span class="sb"> </span><span class="si">${</span><span class="nx">firstName</span><span class="si">}</span><span class="sb">`</span><span class="p">;</span>
 </code></pre></div>
 <p><br></p>
-<h3 id="_11">状態を初期値に戻す<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h3>
-<h4 id="_12">▼ モーダルに関する状態の初期化<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h4>
+<h3 id="_11">中身が同じ値を、変更として扱わせない<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h3>
+<p>例えば、グラフの目盛りに使う日付の配列をレンダリングのたびに作り、描画処理の依存配列（値が変わったかを比べる対象のリスト）に指定するとする。</p>
+<p>React は、配列やオブジェクトを中身ではなく参照で比べるため、中身が同じでも作り直せば変更とみなす。</p>
+<p>すると、ユーザーが別のページへのリンクを押しただけで、再レンダリングが起こり、グラフが消えて描き直される。</p>
+<p>そのため、依存配列には文字列や数値などのもとになる値を指定し、配列やオブジェクトは使う処理の中で作る。これは <code>useEffect</code> だけでなく、<code>useMemo</code> や <code>React.memo</code> でも同じである。</p>
+<div class="highlight"><pre><span></span><code><span class="c1">// NG：レンダリングのたびに新しい配列になり、毎回グラフを描き直す</span>
+<span class="c1">// const days = Array.from({length: lastDay}, (_, i) =&gt; i + 1);</span>
+<span class="c1">// useEffect(() =&gt; renderChart(days), [days]);</span>
+
+<span class="c1">// OK：配列は処理の中で作り、依存配列には数値を指定する</span>
+<span class="nx">useEffect</span><span class="p">(()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">days</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Array</span><span class="p">.</span><span class="kr">from</span><span class="p">({</span><span class="nx">length</span><span class="o">:</span><span class="w"> </span><span class="kt">lastDay</span><span class="p">},</span><span class="w"> </span><span class="p">(</span><span class="nx">_</span><span class="p">,</span><span class="w"> </span><span class="nx">i</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">i</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">);</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">renderChart</span><span class="p">(</span><span class="nx">days</span><span class="p">);</span>
+<span class="p">},</span><span class="w"> </span><span class="p">[</span><span class="nx">lastDay</span><span class="p">]);</span>
+</code></pre></div>
+<p><br></p>
+<h3 id="_12">状態を初期値に戻す<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h3>
+<h4 id="_13">▼ モーダルに関する状態の初期化<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h4>
 <p>例えば、結果待ちの間に確認モーダルを閉じても、確認モーダルの状態はページのコンポーネントが持つため、見えないところで『結果を待っている』状態が残ってしまう。</p>
 <p>すると、ユーザーが次に確認モーダルを開くと、まだ何も実行していないのに結果待ちの表示が出ていて実行ボタンを押しても何も起きず、ページを再読み込みするまで実行できなくなってしまう。</p>
 <p>そのため、閉じるときはモーダル用の状態も初期値に戻し、閉じる操作が複数ある場合は 1 つの関数にまとめる。</p>
@@ -37273,7 +37313,7 @@
 <span class="p">);</span>
 </code></pre></div>
 <p><br></p>
-<h4 id="_13">▼ フォームに関する状態の初期化<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h4>
+<h4 id="_14">▼ フォームに関する状態の初期化<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h4>
 <p>例えば、<code>useFetcher</code> でフォームを送信すると、ページを移動しないため、入力欄は送信前のまま表示され続ける。</p>
 <p>すると、入力欄に送信した値が見えたままになり、送信できたのかがわかりにくく、そのまま登録ボタンを押すと同じ内容を二重に登録してしまう。</p>
 <p>そのため、送信が成功したら、入力欄を初期値に戻す。</p>
@@ -37307,7 +37347,7 @@
 <span class="p">};</span>
 </code></pre></div>
 <p><br></p>
-<h4 id="_14">▼ 編集に関する状態の初期化<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h4>
+<h4 id="_15">▼ 編集に関する状態の初期化<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h4>
 <p>例えば、編集をキャンセルしても、入力欄には編集途中の値が残ったままになる。</p>
 <p>すると、ユーザーが次に編集ボタンを押すと、キャンセルしたはずの値が入力欄に表示されていて、保存されたのかキャンセルされたのか判断できなくなってしまう。</p>
 <p>そのため、キャンセルしたら、入力欄を保存されている値に戻す。</p>
@@ -37324,7 +37364,7 @@
 <span class="p">};</span>
 </code></pre></div>
 <p><br></p>
-<h4 id="_15">▼ エラーに関する状態の初期化<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h4>
+<h4 id="_16">▼ エラーに関する状態の初期化<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h4>
 <p>例えば、処理に失敗するとエラーメッセージを状態に保存するが、再実行してもこの状態は自動では消えない。</p>
 <p>すると、ユーザーが再実行して成功しても、画面には前回の失敗のエラーメッセージが表示されたままになり、また失敗したと思って何度も実行してしまう。</p>
 <p>そのため、再実行する前に、エラーを初期値に戻す。</p>
